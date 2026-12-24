@@ -1,0 +1,10 @@
+import b1 from './book1.js'; const c1 = new URL('../covers/b1.webp', import.meta.url).href;
+import b2 from './book2.js'; const c2 = new URL('../covers/b2.webp', import.meta.url).href;
+import b3 from './book3.js'; const c3 = new URL('../covers/b3.webp', import.meta.url).href;
+import b4 from './book4.js'; const c4 = new URL('../covers/b4.webp', import.meta.url).href;
+import b5 from './book5.js'; const c5 = new URL('../covers/b5.webp', import.meta.url).href;
+import b6 from './book6.js'; const c6 = new URL('../covers/b6.webp', import.meta.url).href;
+import b7 from './book7.js'; const c7 = new URL('../covers/b7.webp', import.meta.url).href;
+import b8 from './book8.js'; const c8 = new URL('../covers/b8.webp', import.meta.url).href;
+const gf = new URL('../covers/g_feed.webp', import.meta.url).href; const gh = new URL('../covers/g_hop.webp', import.meta.url).href; const gw = new URL('../covers/g_write.webp', import.meta.url).href; const gd = new URL('../covers/g_ducks.webp', import.meta.url).href; const gs = new URL('../covers/g_share.webp', import.meta.url).href;
+export default { games: { feed: gf, hop: gh, share: gs, write: gw, ducks: gd }, 1: b1, 2: b2, 3: b3, 4: b4, 5: b5, 6: b6, 7: b7, 8: b8, covers: { 1: c1, 2: c2, 3: c3, 4: c4, 5: c5, 6: c6, 7: c7, 8: c8 } };

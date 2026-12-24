@@ -1,0 +1,1390 @@
+{
+ "books": [
+  {
+   "week": 1,
+   "title": "Sun? Nut!",
+   "pages": [
+    {
+     "page": 1,
+     "narrator": "It is dark. Rexie is looking for something big and bright. He looks under his foot.",
+     "read": "Sun? Sun?"
+    },
+    {
+     "page": 2,
+     "narrator": "He finds something round. He holds it up to the sky. Ta-da!",
+     "read": "A sun!"
+    },
+    {
+     "page": 3,
+     "narrator": "Somebody very small coughs.",
+     "read": "A nut."
+    },
+    {
+     "page": 4,
+     "narrator": "Rexie tries again. He grabs something from the grass without looking. Ta-da!",
+     "read": "A sun!"
+    },
+    {
+     "page": 5,
+     "narrator": "It is not. And its arms are folded.",
+     "read": "An ant."
+    },
+    {
+     "page": 6,
+     "narrator": "Rexie gives up. He finds a nice warm rock for his bottom.",
+     "read": "Sat."
+    },
+    {
+     "page": 7,
+     "narrator": "The rock gets warmer. The rock starts to go up.",
+     "read": "Sun! Sun! Sun!"
+    },
+    {
+     "page": 8,
+     "narrator": "Far below, somebody very small has lunch.",
+     "read": "An ant sat at a nut."
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "title": "Tap, Tap! Up!",
+   "pages": [
+    {
+     "page": 1,
+     "narrator": "Rexie and Pip find the perfect hill for a picnic. It is soft. It is a bit hairy.",
+     "read": "I sit. I sip."
+    },
+    {
+     "page": 2,
+     "narrator": "Snnnork, says the hill. Hills do not usually say that.",
+     "read": "The mat tips."
+    },
+    {
+     "page": 3,
+     "narrator": "Pip thinks the hill is going to hatch. Pip helps, all day long.",
+     "read": "Pip sat. Pip sat. Pip sat."
+    },
+    {
+     "page": 4,
+     "narrator": "Rexie knocks, to see if anybody is in.",
+     "read": "I tap. Tap, tap, tap!"
+    },
+    {
+     "page": 5,
+     "narrator": "Somebody is in.",
+     "read": "Up, up, up!"
+    },
+    {
+     "page": 6,
+     "narrator": "It has a nose. It has a tail. It is as big as a barn.",
+     "read": "A pup!"
+    },
+    {
+     "page": 7,
+     "narrator": "It sees one small cup of juice.",
+     "read": "The pup sips. Sip, sip, sip!"
+    },
+    {
+     "page": 8,
+     "narrator": "Then it lies down again. Right on the picnic.",
+     "read": "The pup naps. I sit. I sip. I nap."
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "title": "Dig, Dog, Dig!",
+   "pages": [
+    {
+     "page": 1,
+     "narrator": "Somebody has lost a bone. Do not tell him where it is. Just look at his head.",
+     "read": "Dig, dog, dig!"
+    },
+    {
+     "page": 2,
+     "narrator": "Out comes something heavy. Somebody inside it says: shh! He is playing hide-and-seek.",
+     "read": "It is a pot. Dad is in it!"
+    },
+    {
+     "page": 3,
+     "narrator": "Out comes a wet nose. Then a shower cap.",
+     "read": "It is a pig! The pig is mad."
+    },
+    {
+     "page": 4,
+     "narrator": "He is very sorry. He goes far, far away and tries a new spot.",
+     "read": "Dig, dog, dig!"
+    },
+    {
+     "page": 5,
+     "narrator": "Out comes a wet nose. Then a shower cap.",
+     "read": "It is the pig! The pig is mad, mad, mad!"
+    },
+    {
+     "page": 6,
+     "narrator": "The pig lifts one wet toe. The toe points at the dog's head.",
+     "read": "Is it on top? It is on top!"
+    },
+    {
+     "page": 7,
+     "narrator": "The dog is so happy that he jumps. There is only one place to land.",
+     "read": "Mud on Mom. Mud on Dad. Mud on Pip!"
+    },
+    {
+     "page": 8,
+     "narrator": "Everybody is happy. But wait. Now somebody has lost his soap.",
+     "read": "Dig, pig, dig!"
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "title": "Cut, Cut, Cut!",
+   "pages": [
+    {
+     "page": 1,
+     "narrator": "This fluffy fellow has too much fluff. So Rexie opens a barber shop.",
+     "read": "The cat is hot."
+    },
+    {
+     "page": 2,
+     "narrator": "Rexie has never done this before. He shuts his eyes to help.",
+     "read": "Cut, cut, cut!"
+    },
+    {
+     "page": 3,
+     "narrator": "He opens his eyes. There is one giant heap. There is one very small somebody.",
+     "read": "Is it a rat? It is the cat!"
+    },
+    {
+     "page": 4,
+     "narrator": "The heap is much too good to throw away.",
+     "read": "A hat on Mom. A hat on Dad. A hat on Pip."
+    },
+    {
+     "page": 5,
+     "narrator": "There is still some left.",
+     "read": "A hat on the pig. A hat on the dog. A hat on the hut!"
+    },
+    {
+     "page": 6,
+     "narrator": "Everybody is cozy. Well. Nearly everybody.",
+     "read": "The cat is not hot."
+    },
+    {
+     "page": 7,
+     "narrator": "So they all give them back. Every single one.",
+     "read": "The cat ran to us. Hat, hat, hat, hat, hat!"
+    },
+    {
+     "page": 8,
+     "narrator": "And now?",
+     "read": "The cat is hot."
+    }
+   ]
+  },
+  {
+   "week": 5,
+   "title": "No, Nub, No!",
+   "pages": [
+    {
+     "page": 1,
+     "narrator": "Nub likes things neat. He meets a beetle with far too many spots.",
+     "read": "A bug! Rub, rub, rub!"
+    },
+    {
+     "page": 2,
+     "narrator": "The beetle looks down. Where did they all go?",
+     "read": "No, Nub, no!"
+    },
+    {
+     "page": 3,
+     "narrator": "Next he meets a lady with far too many feathers.",
+     "read": "A hen! Rub, rub, rub!"
+    },
+    {
+     "page": 4,
+     "narrator": "Under the feathers: polka-dot underpants.",
+     "read": "No, Nub, no!"
+    },
+    {
+     "page": 5,
+     "narrator": "Next, something large, full of people.",
+     "read": "A big bus! Rub, rub, rub!"
+    },
+    {
+     "page": 6,
+     "narrator": "Then Nub gets an itch. It is on his own tummy.",
+     "read": "Rub, rub, rub. No, Nub, no!"
+    },
+    {
+     "page": 7,
+     "narrator": "The lady in the underpants finds a pencil. She draws him a new body. She does it with her foot.",
+     "read": "Is it a bug? Is it a bus? Is it an egg? It is Nub!"
+    },
+    {
+     "page": 8,
+     "narrator": "He is not neat at all. He looks. He honks. He loves it.",
+     "read": "Go, Nub, go!"
+    }
+   ]
+  },
+  {
+   "week": 6,
+   "title": "The Big, Red Lid",
+   "pages": [
+    {
+     "page": 1,
+     "narrator": "Here is a pot. There is a note on it. The note says: Do not open.",
+     "read": "A big, red lid."
+    },
+    {
+     "page": 2,
+     "narrator": "Rexie is only going to look.",
+     "read": "He sat. He got up. He sat."
+    },
+    {
+     "page": 3,
+     "narrator": "Rexie is only going to touch it. Once.",
+     "read": "Tap, tap, tap."
+    },
+    {
+     "page": 4,
+     "narrator": "Something inside touches it back.",
+     "read": "Tap, tap, tap!"
+    },
+    {
+     "page": 5,
+     "narrator": "Watch how brave he is.",
+     "read": "He ran. He hid. He ran to the lid."
+    },
+    {
+     "page": 6,
+     "narrator": "Well. Somebody has to.",
+     "read": "Up, lid, up!"
+    },
+    {
+     "page": 7,
+     "narrator": "Something comes out. Then something else.",
+     "read": "A leg! A leg! A big, red leg!"
+    },
+    {
+     "page": 8,
+     "narrator": "Everybody is in there, eating lunch. Shut the door, they say. You are letting the warm out.",
+     "read": "It is jam! He got in. It is fun!"
+    }
+   ]
+  },
+  {
+   "week": 7,
+   "title": "The Yak in a Wig",
+   "pages": [
+    {
+     "page": 1,
+     "narrator": "It is white and fluffy. If you look closely, it has a tail. Shh.",
+     "read": "The yak had a wig. He had it on top."
+    },
+    {
+     "page": 2,
+     "narrator": "",
+     "read": "The wig got up. The wig ran!"
+    },
+    {
+     "page": 3,
+     "narrator": "",
+     "read": "Is it in the van? No! Is it in the web? No! Is it on the pig? Yes!"
+    },
+    {
+     "page": 4,
+     "narrator": "",
+     "read": "A hen in a wig! A kid in a wig! A bug in a wig!"
+    },
+    {
+     "page": 5,
+     "narrator": "",
+     "read": "Vet, vet! The wig ran. It hid. It had jam!"
+    },
+    {
+     "page": 6,
+     "narrator": "The vet listens. She listens again. It is purring.",
+     "read": "It is not a wig. It is a cat!"
+    },
+    {
+     "page": 7,
+     "narrator": "He thinks about this for a long, long time.",
+     "read": "Can the cat sit on the yak?"
+    },
+    {
+     "page": 8,
+     "narrator": "",
+     "read": "Yes! Yes, yes, yes!"
+    }
+   ]
+  },
+  {
+   "week": 8,
+   "title": "Rex",
+   "pages": [
+    {
+     "page": 1,
+     "narrator": "Once there was no valley. There was a pencil, a huge blank page, and somebody very small.",
+     "read": "It is Rex. He is not big."
+    },
+    {
+     "page": 2,
+     "narrator": "He tried to draw a nice smooth hill.",
+     "read": "Zig, zag, zig, zag!"
+    },
+    {
+     "page": 3,
+     "narrator": "",
+     "read": "Is it a pig? Is it a dog? Yes!"
+    },
+    {
+     "page": 4,
+     "narrator": "Next he drew feet. He liked feet. He forgot to stop.",
+     "read": "It is a fox. A leg, a leg, a leg, a leg, a leg, a leg. Six! Quit it, Rex!"
+    },
+    {
+     "page": 5,
+     "narrator": "The fox laughed. The little one thought: she is laughing at my drawing.",
+     "read": "Rex hid in a box."
+    },
+    {
+     "page": 6,
+     "narrator": "But that is not why she laughed.",
+     "read": "The fox can run on six. The fox can hop on six. It is fun!"
+    },
+    {
+     "page": 7,
+     "narrator": "",
+     "read": "Rex got up. Zip! Zap! A big, red sun!"
+    },
+    {
+     "page": 8,
+     "narrator": "This page is not finished. That is on purpose.",
+     "read": "Rex did a lot. Can I? Yes!"
+    }
+   ]
+  }
+ ],
+ "lexicon": {
+  "an": [
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "n",
+    "N"
+   ]
+  ],
+  "ant": [
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "n",
+    "N"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "at": [
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "big": [
+   [
+    "b",
+    "B"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "g",
+    "G"
+   ]
+  ],
+  "box": [
+   [
+    "b",
+    "B"
+   ],
+   [
+    "o",
+    "AA"
+   ],
+   [
+    "x",
+    "K S"
+   ]
+  ],
+  "bug": [
+   [
+    "b",
+    "B"
+   ],
+   [
+    "u",
+    "AH"
+   ],
+   [
+    "g",
+    "G"
+   ]
+  ],
+  "bus": [
+   [
+    "b",
+    "B"
+   ],
+   [
+    "u",
+    "AH"
+   ],
+   [
+    "s",
+    "S"
+   ]
+  ],
+  "can": [
+   [
+    "c",
+    "K"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "n",
+    "N"
+   ]
+  ],
+  "cat": [
+   [
+    "c",
+    "K"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "cut": [
+   [
+    "c",
+    "K"
+   ],
+   [
+    "u",
+    "AH"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "dad": [
+   [
+    "d",
+    "D"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "d",
+    "D"
+   ]
+  ],
+  "did": [
+   [
+    "d",
+    "D"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "d",
+    "D"
+   ]
+  ],
+  "dig": [
+   [
+    "d",
+    "D"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "g",
+    "G"
+   ]
+  ],
+  "dog": [
+   [
+    "d",
+    "D"
+   ],
+   [
+    "o",
+    "AA"
+   ],
+   [
+    "g",
+    "G"
+   ]
+  ],
+  "egg": [
+   [
+    "e",
+    "EH"
+   ],
+   [
+    "gg",
+    "G"
+   ]
+  ],
+  "fox": [
+   [
+    "f",
+    "F"
+   ],
+   [
+    "o",
+    "AA"
+   ],
+   [
+    "x",
+    "K S"
+   ]
+  ],
+  "fun": [
+   [
+    "f",
+    "F"
+   ],
+   [
+    "u",
+    "AH"
+   ],
+   [
+    "n",
+    "N"
+   ]
+  ],
+  "got": [
+   [
+    "g",
+    "G"
+   ],
+   [
+    "o",
+    "AA"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "had": [
+   [
+    "h",
+    "HH"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "d",
+    "D"
+   ]
+  ],
+  "hat": [
+   [
+    "h",
+    "HH"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "hen": [
+   [
+    "h",
+    "HH"
+   ],
+   [
+    "e",
+    "EH"
+   ],
+   [
+    "n",
+    "N"
+   ]
+  ],
+  "hid": [
+   [
+    "h",
+    "HH"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "d",
+    "D"
+   ]
+  ],
+  "hop": [
+   [
+    "h",
+    "HH"
+   ],
+   [
+    "o",
+    "AA"
+   ],
+   [
+    "p",
+    "P"
+   ]
+  ],
+  "hot": [
+   [
+    "h",
+    "HH"
+   ],
+   [
+    "o",
+    "AA"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "hut": [
+   [
+    "h",
+    "HH"
+   ],
+   [
+    "u",
+    "AH"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "in": [
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "n",
+    "N"
+   ]
+  ],
+  "it": [
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "jam": [
+   [
+    "j",
+    "JH"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "m",
+    "M"
+   ]
+  ],
+  "kid": [
+   [
+    "k",
+    "K"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "d",
+    "D"
+   ]
+  ],
+  "leg": [
+   [
+    "l",
+    "L"
+   ],
+   [
+    "e",
+    "EH"
+   ],
+   [
+    "g",
+    "G"
+   ]
+  ],
+  "lid": [
+   [
+    "l",
+    "L"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "d",
+    "D"
+   ]
+  ],
+  "lot": [
+   [
+    "l",
+    "L"
+   ],
+   [
+    "o",
+    "AA"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "mad": [
+   [
+    "m",
+    "M"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "d",
+    "D"
+   ]
+  ],
+  "mat": [
+   [
+    "m",
+    "M"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "mom": [
+   [
+    "m",
+    "M"
+   ],
+   [
+    "o",
+    "AA"
+   ],
+   [
+    "m",
+    "M"
+   ]
+  ],
+  "mud": [
+   [
+    "m",
+    "M"
+   ],
+   [
+    "u",
+    "AH"
+   ],
+   [
+    "d",
+    "D"
+   ]
+  ],
+  "nap": [
+   [
+    "n",
+    "N"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "p",
+    "P"
+   ]
+  ],
+  "naps": [
+   [
+    "n",
+    "N"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "p",
+    "P"
+   ],
+   [
+    "s",
+    "S"
+   ]
+  ],
+  "not": [
+   [
+    "n",
+    "N"
+   ],
+   [
+    "o",
+    "AA"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "nub": [
+   [
+    "n",
+    "N"
+   ],
+   [
+    "u",
+    "AH"
+   ],
+   [
+    "b",
+    "B"
+   ]
+  ],
+  "nut": [
+   [
+    "n",
+    "N"
+   ],
+   [
+    "u",
+    "AH"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "on": [
+   [
+    "o",
+    "AA"
+   ],
+   [
+    "n",
+    "N"
+   ]
+  ],
+  "pig": [
+   [
+    "p",
+    "P"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "g",
+    "G"
+   ]
+  ],
+  "pip": [
+   [
+    "p",
+    "P"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "p",
+    "P"
+   ]
+  ],
+  "pot": [
+   [
+    "p",
+    "P"
+   ],
+   [
+    "o",
+    "AA"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "pup": [
+   [
+    "p",
+    "P"
+   ],
+   [
+    "u",
+    "AH"
+   ],
+   [
+    "p",
+    "P"
+   ]
+  ],
+  "quit": [
+   [
+    "qu",
+    "K W"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "ran": [
+   [
+    "r",
+    "R"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "n",
+    "N"
+   ]
+  ],
+  "rat": [
+   [
+    "r",
+    "R"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "red": [
+   [
+    "r",
+    "R"
+   ],
+   [
+    "e",
+    "EH"
+   ],
+   [
+    "d",
+    "D"
+   ]
+  ],
+  "rex": [
+   [
+    "r",
+    "R"
+   ],
+   [
+    "e",
+    "EH"
+   ],
+   [
+    "x",
+    "K S"
+   ]
+  ],
+  "rub": [
+   [
+    "r",
+    "R"
+   ],
+   [
+    "u",
+    "AH"
+   ],
+   [
+    "b",
+    "B"
+   ]
+  ],
+  "run": [
+   [
+    "r",
+    "R"
+   ],
+   [
+    "u",
+    "AH"
+   ],
+   [
+    "n",
+    "N"
+   ]
+  ],
+  "sat": [
+   [
+    "s",
+    "S"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "sip": [
+   [
+    "s",
+    "S"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "p",
+    "P"
+   ]
+  ],
+  "sips": [
+   [
+    "s",
+    "S"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "p",
+    "P"
+   ],
+   [
+    "s",
+    "S"
+   ]
+  ],
+  "sit": [
+   [
+    "s",
+    "S"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "six": [
+   [
+    "s",
+    "S"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "x",
+    "K S"
+   ]
+  ],
+  "sun": [
+   [
+    "s",
+    "S"
+   ],
+   [
+    "u",
+    "AH"
+   ],
+   [
+    "n",
+    "N"
+   ]
+  ],
+  "tap": [
+   [
+    "t",
+    "T"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "p",
+    "P"
+   ]
+  ],
+  "tips": [
+   [
+    "t",
+    "T"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "p",
+    "P"
+   ],
+   [
+    "s",
+    "S"
+   ]
+  ],
+  "top": [
+   [
+    "t",
+    "T"
+   ],
+   [
+    "o",
+    "AA"
+   ],
+   [
+    "p",
+    "P"
+   ]
+  ],
+  "up": [
+   [
+    "u",
+    "AH"
+   ],
+   [
+    "p",
+    "P"
+   ]
+  ],
+  "us": [
+   [
+    "u",
+    "AH"
+   ],
+   [
+    "s",
+    "S"
+   ]
+  ],
+  "van": [
+   [
+    "v",
+    "V"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "n",
+    "N"
+   ]
+  ],
+  "vet": [
+   [
+    "v",
+    "V"
+   ],
+   [
+    "e",
+    "EH"
+   ],
+   [
+    "t",
+    "T"
+   ]
+  ],
+  "web": [
+   [
+    "w",
+    "W"
+   ],
+   [
+    "e",
+    "EH"
+   ],
+   [
+    "b",
+    "B"
+   ]
+  ],
+  "wig": [
+   [
+    "w",
+    "W"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "g",
+    "G"
+   ]
+  ],
+  "yak": [
+   [
+    "y",
+    "Y"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "k",
+    "K"
+   ]
+  ],
+  "yes": [
+   [
+    "y",
+    "Y"
+   ],
+   [
+    "e",
+    "EH"
+   ],
+   [
+    "s",
+    "S"
+   ]
+  ],
+  "zag": [
+   [
+    "z",
+    "Z"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "g",
+    "G"
+   ]
+  ],
+  "zap": [
+   [
+    "z",
+    "Z"
+   ],
+   [
+    "a",
+    "AE"
+   ],
+   [
+    "p",
+    "P"
+   ]
+  ],
+  "zig": [
+   [
+    "z",
+    "Z"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "g",
+    "G"
+   ]
+  ],
+  "zip": [
+   [
+    "z",
+    "Z"
+   ],
+   [
+    "i",
+    "IH"
+   ],
+   [
+    "p",
+    "P"
+   ]
+  ]
+ }
+}

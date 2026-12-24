@@ -1,0 +1,24 @@
+/* The moving picture between pages (#jc) and the one way home (#jhome), the same in every part. */
+#jc{position:fixed;inset:0;z-index:40;overflow:hidden;background:#d8efc4;transition:opacity .55s;pointer-events:auto}
+#jc.off{opacity:0;pointer-events:none}
+#jc i{position:absolute;inset:-2%;background:center/cover no-repeat;will-change:transform;animation:jz 9s ease-out both}
+@keyframes jz{from{transform:scale(1)}
+to{transform:scale(1.13)}}
+#jc p{position:absolute;left:50%;bottom:9vh;margin:0 0 0 -91px;width:182px;height:74px;border-radius:40px;background:#fffdf6;box-shadow:0 8px 22px #3a2a1040}
+#jc b{position:absolute;top:22px;width:30px;height:30px;border-radius:50%;background:#ff9a4d;will-change:transform;animation:jb .5s infinite alternate cubic-bezier(.3,0,.6,1)}
+#jc b:nth-child(1){left:28px}
+#jc b:nth-child(2){left:76px;background:#5cc46a;animation-delay:.17s}
+#jc b:nth-child(3){left:124px;background:#4aa8f5;animation-delay:.34s}
+@keyframes jb{from{transform:translateY(7px) scale(1.08,.92)}
+to{transform:translateY(-22px)}}
+#jc.go{animation:jg .36s cubic-bezier(.3,0,.5,1) both}
+@keyframes jg{from{clip-path:circle(0 at var(--x) var(--y))}
+to{clip-path:circle(150vmax at var(--x) var(--y))}}
+#jhome{all:unset;box-sizing:border-box;position:fixed;left:max(14px,env(safe-area-inset-left));top:max(14px,env(safe-area-inset-top));z-index:41;width:96px;height:96px;border-radius:30px;background:#fffdf6;color:#4a3420;box-shadow:0 5px 0 #e3b06b,0 11px 20px #3a2a1038;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font:800 16px/1 ui-rounded,"Nunito","Segoe UI",system-ui,sans-serif;cursor:pointer;touch-action:none;-webkit-user-select:none;user-select:none;transition:transform .15s}
+#jhome svg{width:56px;height:54px}
+#jhome:active{transform:translateY(4px) scale(.96)}
+#jhome[hidden]{display:none}
+#jhome:focus-visible{outline:4px solid #2f7de0}
+@media (max-height:480px){#jhome{width:88px;height:88px}
+#jhome svg{width:50px;height:48px}}
+#jstuck{position:absolute;left:50%;top:12vh;transform:translateX(-50%);max-width:80vw;padding:16px 26px;border-radius:26px;background:#fffdf6;color:#4a3420;font:700 20px/1.35 system-ui,sans-serif;text-align:center;box-shadow:0 8px 22px #3a2a1040}
