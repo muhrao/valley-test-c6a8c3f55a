@@ -10,7 +10,7 @@
 // So this name starts with 'dwmjoin:' and the app lives in a folder such as v5/. The folder is part of the name,
 // so two copies of this app in two folders leave each other alone.
 const PREFIX = 'dwmjoin:' + new URL(self.registration.scope).pathname + ':';
-const VERSION = 'eec1baf111fa';
+const VERSION = 'e211a435a2e3';
 const NAME = PREFIX + VERSION;
 const UNITS = {
  "start": [
@@ -2060,10 +2060,10 @@ const HASHES = {
  "camera/src/save.js": "ec068f1bf04101c2329ab8c4d3174d441975d9f7e2bc0a5bfb238eb045b4a330",
  "camera/src/toy.js": "b29252c2aa068ca6d56a236987aab558432d8009f18c15881cb9bd42ab356c52",
  "camera/src/cut.js": "a9340fc5ad64df27c4607de19f96cf4c10a9509fcd54899bd1a9109c1eff5ad7",
- "camera/src/page.js": "009d3cef87bee6f866faadf34c48ce92b966d48dca36cc51c75808fae22200f7",
+ "camera/src/page.js": "cc297cfad0ffe8328996090d8276dcbc1f371ac9f0cb79bb192009caadbe6eb4",
  "camera/src/leftover.js": "725549c55bbc15eb2e0bc146160ab75bf8813bcbe2cac4a1695b365ddad34a3e",
  "camera/src/worker.js": "881d0ef0849b702fca362340ef119205af7b86765883c12de95f84a71535b7fd",
- "camera/src/screens.js": "ef67fbfa8672c370ad74422c3484915bac8283876e20e4c5513c2669148d0957",
+ "camera/src/screens.js": "110ffff1128b7e619a1a4f14e52be15d15f402d382f3191bfa2f2ae7d6535b16",
  "camera/src/main.js": "a3033e02609c5e0f8bb2b632b526f03480ef70c070f117cbf2c59a541e8bcf6b",
  "camera/src/boot.js": "db9bf13d65c56254c099d81c44a290f14889bfaabe48173dc952faf0ead5826c",
  "camera/src/gen/shapes.bin": "b864831ff43ec2e908fa37b11c29988550decee8382ff25c61228d3dc63b2b5d",

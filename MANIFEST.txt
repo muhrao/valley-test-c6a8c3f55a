@@ -1,5 +1,5 @@
 Every file in this folder.
-Offline copy eec1baf111fa. Columns: file | bytes | sha256 | what it is | made from (folders inside app/v2/design/)
+Offline copy e211a435a2e3. Columns: file | bytes | sha256 | what it is | made from (folders inside app/v2/design/)
 The tested copies the parts were taken from: valley = world3d/publish5/, house = dollhouse3d/publish2/, books = books3d/publish2/, race = racer/publish/, stomp = stomp/publish/, camera = toycam/publish/
 
 LICENSES.md | 1015 | e344b0234178ae74b91b50321fd7d7e63c1b6c341e1421b762882e1b03632f5f | licences of everything in this folder | joined/LICENSES.md
@@ -588,10 +588,10 @@ camera/src/gen/shapes.bin | 740211 | b864831ff43ec2e908fa37b11c29988550decee8382
 camera/src/kit.js | 9003 | 17fa74ba23f0d25874ef61cbf1b238e8346271bfd93e6e241f8241381b194437 | Small modelling kit: swept tubes, lathes, soft boxes. Works in the browser and at build time (three is plain maths here). | toycam/src/kit.js
 camera/src/leftover.js | 10052 | 725549c55bbc15eb2e0bc146160ab75bf8813bcbe2cac4a1695b365ddad34a3e | Leftover floor inside a finished cut (between legs, under arms). It is only OFFERED: he takes it away with one tap, or leaves it. | toycam/src/leftover.js
 camera/src/main.js | 16746 | a3033e02609c5e0f8bb2b632b526f03480ef70c070f117cbf2c59a541e8bcf6b | The stage: the sunny valley, Rexie, a little bed, and his toy. | toycam/src/main.js
-camera/src/page.js | 13961 | 009d3cef87bee6f866faadf34c48ce92b966d48dca36cc51c75808fae22200f7 | One coloring page from the cut-out: find the toy's real parts by colour (not by light and shade), smooth their borders, draw every border as one thick | toycam/src/page.js
+camera/src/page.js | 22394 | cc297cfad0ffe8328996090d8276dcbc1f371ac9f0cb79bb192009caadbe6eb4 | One coloring page from the cut-out: find the toy's real parts by colour (not by light and shade), smooth their borders, draw every border as one thick | toycam/src/page.js
 camera/src/rexie.js | 16008 | 7ab50983bb891fcf0cfeaae9d9123adf009cd8af1e412f039f3464d425137fb1 | Rexie: skeleton, moods, walk, dance. Every channel is a spring, so parts follow through and settle. | toycam/src/rexie.js
 camera/src/save.js | 4402 | ec068f1bf04101c2329ab8c4d3174d441975d9f7e2bc0a5bfb238eb045b4a330 | Everything he makes stays on this tablet, in its own little database. Each toy has its own record, so nothing can write over another. | toycam/src/save.js
-camera/src/screens.js | 27161 | ef67fbfa8672c370ad74422c3484915bac8283876e20e4c5513c2669148d0957 | The flat screens: camera, circle, tidy up, the shelf of toys, the coloring page. Pictures stay in this page's memory and on this tablet; nothing here  | toycam/src/screens.js
+camera/src/screens.js | 27654 | 110ffff1128b7e619a1a4f14e52be15d15f402d382f3191bfa2f2ae7d6535b16 | The flat screens: camera, circle, tidy up, the shelf of toys, the coloring page. Pictures stay in this page's memory and on this tablet; nothing here  | toycam/src/screens.js
 camera/src/sdf.js | 3589 | f1238e30bbddb9d057f501309ea2c9926646d1e70ad21df9bb900c2a556f1397 | Small sculpting kit: distance shapes, smooth joins, and "surface nets" to turn them into a mesh. | toycam/src/sdf.js
 camera/src/sets.js | 35303 | 60ce9f003d1a325ea775a34aad35dfa3da2c31bf1928f9890cc308caacc98e54 | The house: five sets built in code. Each room is one mesh (so it is cheap), with soft corners worked out when it loads. | toycam/src/sets.js
 camera/src/toy.js | 17336 | b29252c2aa068ca6d56a236987aab558432d8009f18c15881cb9bd42ab356c52 | A finished toy, alive. This file knows nothing of the camera: it takes a saved toy and the "film look" of the world it goes to (the valley's or the do | toycam/src/toy.js
@@ -818,7 +818,7 @@ stomp/src/toys.js | 16821 | 77e92ed3ba72465512a089546c74326805e27d774fa85bee477f
 stomp/src/ui.js | 5738 | 5805b038ee3ce0a02087faf951af1fa395f31ab710866e8a1381505fe752a78b | The few buttons there are. Every one has a picture and a word, and answers when the finger lifts. | stomp/src/ui.js
 stomp/src/world.js | 39907 | 85af6d43f50ffb36b586ae7d12fde71c90a068250e144c78141b554948142686 | The valley: land, river, grass, flowers, trees, sky, small wildlife. Everything is built in code. | stomp/src/world.js
 stomp/start.js | 385 | ed6f495b9fa1bb57ccb50046cca3aa21f6276b233047430f5581020ca3fa9086 | starts this part | written by joined/build.mjs
-sw.js | 133124 | d13794aa8cece031b7061e754562f87eac8e2bd3d88db2f35b4dcb454103714a | keeps the app on the tablet for use without internet; lists every file with its hash | joined/src/sw.js
+sw.js | 133124 | 3880774f2fb37c5aa6f61d149f1ce4c4b8900e9ffa37d8357b918f4f79376d55 | keeps the app on the tablet for use without internet; lists every file with its hash | joined/src/sw.js
 valley/LICENSES-3d.md | 985 | 93aa2edf0477d1db2e4ab2020fa9b6e966d728697aee4ca452f02d2325b403a3 | licences of this part | world3d/publish5/LICENSES-3d.md
 valley/audio/alive.m4a | 7284 | b6c5606bcaa408cdfc0774c95e1cf9dd3afc3be5f34ae47d95c4f5e0b8f63b14 | voice clip "alive" | world3d/audio/alive.m4a
 valley/audio/ask.m4a | 17413 | 53b6e0b46a0225a6fb7a09d6ddad76dc63367d447e942eba7315cca2bd17a34d | voice clip "ask" | world3d/audio/ask.m4a
