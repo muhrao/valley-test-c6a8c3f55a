@@ -99,7 +99,12 @@
     if (part) query.set('from', part);
     const saved = Promise.all(beforeLeaving.map(async f => { try { await f(); } catch (e) { console.warn('saving', e); } }));
     await Promise.all([new Promise(r => setTimeout(r, 420)), Promise.race([saved, new Promise(r => setTimeout(r, 1500))])]);
-    location.replace(base + (to ? to + '/' : './') + (query.toString() ? '?' + query : ''));
+    const next = base + (to ? to + '/' : './') + (query.toString() ? '?' + query : '');
+    location.replace(next);
+    // normally this page is gone within a moment. If it is still here, the browser lost the request: ask again,
+    // each time after a longer wait, so that a slow connection is not cut off again and again.
+    const again = wait => setTimeout(() => { location.replace(next); again(wait * 2); }, wait);
+    again(8000);
   };
   // the grown-up corner, open in another tab, deleted the toy photos: forget them here too
   if (part === 'camera' && 'BroadcastChannel' in window) new BroadcastChannel('dwmjoin').onmessage = e => { if (e.data === 'toys deleted') location.reload(); };
@@ -155,13 +160,13 @@
   }, 50);
 
   /* ---- the offline copy ----
-     A newer copy takes over only on the start page, never while someone plays. The other parts are fetched quietly once this one is up. */
+     A newer copy takes over when nobody sees the app: home button, screen off, or closed (why: see changeUnseen in sw.js). The other parts are fetched quietly once this one is up. */
   async function keepCopy() {
     if (!('serviceWorker' in navigator)) return;
     try {
       const worker = navigator.serviceWorker;
       const reg = await worker.register(base + 'sw.js', { updateViaCache: 'none' });
-      if (!part && reg.waiting && worker.controller) reg.waiting.postMessage({ takeOver: true });
+      document.addEventListener('visibilitychange', () => { if (document.hidden) reg.waiting?.postMessage({ unseen: true }); });
       await worker.ready;
       setTimeout(() => reg.active?.postMessage({ fill: part }), part ? 4000 : 9000);
       // An older separate copy of one of our own parts, in the very folder that part has here, must not serve old pages.

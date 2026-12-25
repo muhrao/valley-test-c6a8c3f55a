@@ -10,7 +10,7 @@
 // So this name starts with 'dwmjoin:' and the app lives in a folder such as v5/. The folder is part of the name,
 // so two copies of this app in two folders leave each other alone.
 const PREFIX = 'dwmjoin:' + new URL(self.registration.scope).pathname + ':';
-const VERSION = 'e211a435a2e3';
+const VERSION = 'f42f766f399f';
 const NAME = PREFIX + VERSION;
 const UNITS = {
  "start": [
@@ -78,6 +78,7 @@ const UNITS = {
   "valley/src/leaf.js",
   "valley/src/cells.js",
   "valley/src/story.js",
+  "valley/src/saved.js",
   "valley/src/pencil.js",
   "valley/src/wake.js",
   "valley/src/things.js",
@@ -91,8 +92,11 @@ const UNITS = {
   "valley/src/adv/hill.js",
   "valley/src/adv/river.story.js",
   "valley/src/adv/river.js",
+  "valley/src/adv/cat.story.js",
+  "valley/src/adv/cat.js",
   "valley/src/gen/shelf-hill.webp",
   "valley/src/gen/shelf-river.webp",
+  "valley/src/gen/shelf-cat.webp",
   "valley/src/shelf.js",
   "valley/audio/intro.m4a",
   "valley/audio/ask.m4a",
@@ -143,10 +147,71 @@ const UNITS = {
   "valley/src/audio.js",
   "valley/src/store.js",
   "valley/src/main.js",
-  "valley/audio/r_h_night.m4a",
-  "valley/audio/h_book.m4a",
+  "valley/audio/c_book.m4a",
   "valley/audio/h_line.m4a",
   "valley/audio/h_page.m4a",
+  "valley/audio/r_c_snow.m4a",
+  "valley/audio/r_c_hairy.m4a",
+  "valley/audio/r_c_cup.m4a",
+  "valley/audio/b_cup.m4a",
+  "valley/audio/w_cup.m4a",
+  "valley/audio/l_c.m4a",
+  "valley/audio/l_p.m4a",
+  "valley/audio/c_catch.m4a",
+  "valley/audio/c_purr.m4a",
+  "valley/audio/r_c_hot.m4a",
+  "valley/audio/b_hot.m4a",
+  "valley/audio/w_hot.m4a",
+  "valley/audio/l_o.m4a",
+  "valley/audio/c_melt.m4a",
+  "valley/audio/r_c_up.m4a",
+  "valley/audio/b_cat.m4a",
+  "valley/audio/w_cat.m4a",
+  "shared/audio/l_a.m4a",
+  "valley/audio/c_note.m4a",
+  "valley/audio/h_the.m4a",
+  "valley/audio/c_cat.m4a",
+  "valley/audio/v_is.m4a",
+  "valley/audio/c_hot.m4a",
+  "shared/audio/c_s1.m4a",
+  "valley/audio/r_c_cut.m4a",
+  "valley/audio/b_cut.m4a",
+  "valley/audio/w_cut.m4a",
+  "valley/audio/c_trim.m4a",
+  "valley/audio/c_star.m4a",
+  "valley/audio/c_ran.m4a",
+  "valley/audio/c_to.m4a",
+  "valley/audio/c_us.m4a",
+  "shared/audio/c_s2.m4a",
+  "valley/audio/c_all.m4a",
+  "valley/audio/c_end.m4a",
+  "valley/audio/r_c_again.m4a",
+  "valley/audio/r_c_hat.m4a",
+  "valley/audio/b_hat.m4a",
+  "shared/audio/w_hat.m4a",
+  "valley/audio/c_hats.m4a",
+  "valley/audio/c_more.m4a",
+  "valley/audio/c_hut.m4a",
+  "valley/audio/h_in.m4a",
+  "valley/audio/h_a.m4a",
+  "valley/audio/c_hat.m4a",
+  "valley/audio/c_s3.m4a",
+  "valley/audio/c_steal.m4a",
+  "valley/audio/r_c_run.m4a",
+  "valley/audio/b_run.m4a",
+  "valley/audio/w_run.m4a",
+  "valley/audio/l_r.m4a",
+  "valley/audio/r_c_hug.m4a",
+  "valley/audio/b_hug.m4a",
+  "valley/audio/w_hug.m4a",
+  "valley/audio/l_g.m4a",
+  "valley/src/gen/catbody.json",
+  "valley/src/gen/cathead.json",
+  "valley/src/gen/pig.json",
+  "valley/src/gen/fish.json",
+  "valley/packs/cat.json",
+  "valley/audio/r_h_night.m4a",
+  "valley/audio/h_book.m4a",
   "valley/audio/r_h_what.m4a",
   "valley/audio/h_new.m4a",
   "valley/audio/r_h_rude.m4a",
@@ -154,8 +219,6 @@ const UNITS = {
   "valley/audio/r_h_map.m4a",
   "valley/audio/b_map.m4a",
   "valley/audio/w_map.m4a",
-  "shared/audio/l_a.m4a",
-  "valley/audio/l_p.m4a",
   "valley/audio/h_label.m4a",
   "valley/audio/b_pup.m4a",
   "valley/audio/h_pup.m4a",
@@ -174,7 +237,6 @@ const UNITS = {
   "valley/audio/r_h_nap.m4a",
   "valley/audio/b_nap.m4a",
   "valley/audio/w_nap.m4a",
-  "valley/audio/h_the.m4a",
   "valley/audio/h_naps.m4a",
   "shared/audio/h_s1.m4a",
   "valley/audio/h_end.m4a",
@@ -192,8 +254,6 @@ const UNITS = {
   "valley/audio/b_tin.m4a",
   "valley/audio/w_tin.m4a",
   "valley/audio/r_h_stuck.m4a",
-  "valley/audio/h_in.m4a",
-  "valley/audio/h_a.m4a",
   "valley/audio/h_pan.m4a",
   "valley/audio/h_s2.m4a",
   "valley/audio/r_h_small.m4a",
@@ -208,17 +268,14 @@ const UNITS = {
   "valley/audio/r_v_dig.m4a",
   "valley/audio/b_dig.m4a",
   "valley/audio/w_dig.m4a",
-  "valley/audio/l_g.m4a",
   "valley/audio/v_sorry.m4a",
   "valley/audio/v_same.m4a",
   "valley/audio/r_v_slosh.m4a",
   "valley/audio/v_it.m4a",
-  "valley/audio/v_is.m4a",
   "valley/audio/v_pot.m4a",
   "valley/audio/v_s1.m4a",
   "valley/audio/b_pot.m4a",
   "valley/audio/w_pot.m4a",
-  "valley/audio/l_o.m4a",
   "valley/audio/r_v_home.m4a",
   "valley/audio/v_lead.m4a",
   "valley/audio/v_end.m4a",
@@ -239,8 +296,6 @@ const UNITS = {
   "valley/audio/v_top.m4a",
   "valley/audio/v_s3.m4a",
   "valley/audio/r_v_bath.m4a",
-  "valley/src/gen/pig.json",
-  "valley/src/gen/fish.json",
   "valley/packs/river.json",
   "valley/loading.webp",
   "valley/start.js",
@@ -504,7 +559,7 @@ const UNITS = {
   "books/audio/clips/b3_8_s0.m4a",
   "books/audio/clips/b3_title.m4a",
   "books/audio/clips/b4_1_n.m4a",
-  "books/audio/clips/b4_1_s0.m4a",
+  "shared/audio/c_s1.m4a",
   "books/audio/clips/b4_2_n.m4a",
   "books/audio/clips/b4_2_s0.m4a",
   "books/audio/clips/b4_3_n.m4a",
@@ -521,10 +576,9 @@ const UNITS = {
   "books/audio/clips/b4_6_n.m4a",
   "books/audio/clips/b4_6_s0.m4a",
   "books/audio/clips/b4_7_n.m4a",
-  "books/audio/clips/b4_7_s0.m4a",
+  "shared/audio/c_s2.m4a",
   "books/audio/clips/b4_7_s1.m4a",
   "books/audio/clips/b4_8_n.m4a",
-  "books/audio/clips/b4_8_s0.m4a",
   "books/audio/clips/b4_title.m4a",
   "books/audio/clips/b5_1_n.m4a",
   "books/audio/clips/b5_1_s0.m4a",
@@ -1005,7 +1059,7 @@ const UNITS = {
   "stomp/audio/w_ant.m4a",
   "stomp/audio/w_dad.m4a",
   "stomp/audio/w_ham.m4a",
-  "stomp/audio/w_hat.m4a",
+  "shared/audio/w_hat.m4a",
   "stomp/audio/w_hum.m4a",
   "shared/audio/w_hut.m4a",
   "stomp/audio/w_mad.m4a",
@@ -1095,7 +1149,7 @@ const UNITS = {
  ]
 };
 const HASHES = {
- "join.js": "75541aa512ee1b2bba1f3eebd36bc4c3f72472fb26a058637577400bf507b36c",
+ "join.js": "5fc6040002696d0221da0de38d2461f6adec0a89b4679c469723a0e360022906",
  "start.js": "6a242cf9a61d1cd57abcf7f898f3ba625c456db4e98237f44e99961470de9fa0",
  "sound.js": "6af75b5dafc73d0462b0b1c26ad17701a06c0894931c598da667708ffbfe2f9e",
  "grown.js": "9113df32cae64f016336699d665d21d537d0f7edd397c588a2d07eb340acae92",
@@ -1151,8 +1205,9 @@ const HASHES = {
  "valley/src/gen/ely.json": "535a3ea81c6d4182399d8fdcb107c13a4f59cc35dc0ced38aad00d6e1c0b00b3",
  "valley/src/leaf.js": "43b381071aa985817e819805383216823c4f2fcfa3c30387cc49c63d854bb17f",
  "valley/src/cells.js": "196485d95781dfd8ebf2f227b8d1522a7fc80b9df3ec4e2aa1394fb867feb9a9",
- "valley/src/story.js": "03b720be76f850147fe70b1d650c3f8d2a3cf6ace781175a54203bbdead20ad8",
- "valley/src/pencil.js": "4c27e516896fb13f114958be1688430e2664c78fd2bdf3f0e16ee866e59dfbfd",
+ "valley/src/story.js": "c142b07e473997dc94d37926624ad46cc9f2fce769f3e8fea8be30f4634a8c43",
+ "valley/src/saved.js": "eaa1a16b4f78f0bde96a53401cabedb9405e7c2b94b3c5bf1b107d4051b1e9a6",
+ "valley/src/pencil.js": "52471d845cc59e7b0a33afc205b60d04c349d27ff1fb0b996485ca2f33c09bac",
  "valley/src/wake.js": "5954e32aad8166be7337dbd0d5ae0db0b3e5f4c60697165fa73faf3d39e3f9c6",
  "valley/src/things.js": "b1ac06e9ed4b6127b6ab4a2b50b1ccd7acb7bab9bc6832b3e261e9fbafbf3f03",
  "valley/src/line.js": "63ba1d661c62e9c0493e88de4e46ccb1222bc699095c53e3aafbc3a083baa917",
@@ -1165,9 +1220,12 @@ const HASHES = {
  "valley/src/adv/hill.js": "e0f9843192b2bc658e2da914a7d08f226bff65027e14fc8b044bc50eb1843aed",
  "valley/src/adv/river.story.js": "11e3a09b5c0989a174d74041ef697abdfe450183ff6ebb2870672b8e2d322374",
  "valley/src/adv/river.js": "035fa0637fb9de622acd3de48c511dffd716335662f502c8e03cd595c7561b04",
+ "valley/src/adv/cat.story.js": "2641d7179573562f0f3e3a8639b09a477af4dc2a372d613c77df49f56dee9f0c",
+ "valley/src/adv/cat.js": "c0a696490448f5a0d810811638746c8d81dfd9c46383a710efbcbe358bc719cf",
  "valley/src/gen/shelf-hill.webp": "0b47ae585d596b072ac4d2d21f8939a5cdaf03efdc4710b18139ee5f64a2e2d8",
  "valley/src/gen/shelf-river.webp": "52dab1b8bc43a6a74ee7bcd6731a3869287b99db29c0aa38ea542731f4626c33",
- "valley/src/shelf.js": "2720a4c7e98e917d7710374363d929753e5f07f753144cf0798bb0669af0f253",
+ "valley/src/gen/shelf-cat.webp": "d1c0d4ade26392ef96876aad275bc6e1f824ea9447ceedf97da6a1dbc64c41cf",
+ "valley/src/shelf.js": "4198c9834f378ba03601f3f391f452e9a2dd00a4a28e235d1b88d613b5fc9f39",
  "valley/audio/intro.m4a": "f759f48e449618d6498921b91e95fef118309999e5930311c3def9521495119f",
  "valley/audio/ask.m4a": "53b6e0b46a0225a6fb7a09d6ddad76dc63367d447e942eba7315cca2bd17a34d",
  "shared/audio/word.m4a": "4c7e62e9da3c3c49448c5be3708f12cea8cc7c7a701b4496f4edb59b5f46df06",
@@ -1215,12 +1273,73 @@ const HASHES = {
  "valley/audio/r_friend.m4a": "abe4676f35f39296569be6fdeb005336f8e69146f930bb694bab38210804c9ad",
  "valley/audio/r_yes.m4a": "140c658748380e708e984f9723a46b29eaea80c58e0ed46e009d752972b23df9",
  "valley/src/audio.js": "0e55e7ecec1edb56482414226573afac40de7781c4e664e97e781adf046a8d01",
- "valley/src/store.js": "6b50219b7e22fc05358b73bc35935e5504f441cce99744d45ee6e2adbe08c4a7",
- "valley/src/main.js": "cbcbca3ffbda83769f5ddda5c545b03025dceb8299a23aaf598025aea3848b04",
- "valley/audio/r_h_night.m4a": "dc2a6fc758fcb51ef3467b74322ee27af32d0a113e4a9f530789e95670fce0af",
- "valley/audio/h_book.m4a": "decc25b678d35e6dcd638dfb00d4a7b8520dee8d2e822f53cffbe409bd090a04",
+ "valley/src/store.js": "67d9dbbb9f4a0236401b68cf6821ddba92e22a4e2c9da3ff697a294a52cc7705",
+ "valley/src/main.js": "adbec938bc91fa6d02e7675285bd5a046a70755888b908760bbaa10d29d0a4b8",
+ "valley/audio/c_book.m4a": "19451175321d2f0796f4a06880cdfe7c1e64dfc708ed0d06db4f4dcff871af6b",
  "valley/audio/h_line.m4a": "32e4a8310ba14b381d9bc464b34f2850dbe5852ab6f3b36defd138f98257ac09",
  "valley/audio/h_page.m4a": "eea2b13b0454504de4d1be758c39cdaad112c5aab3a488c7159b2a37e9e202b7",
+ "valley/audio/r_c_snow.m4a": "6da2dd192e68a54a94ef2239e4f3cdb9a31e7bc9598b4ee83f9ce440d5f77ac3",
+ "valley/audio/r_c_hairy.m4a": "f93123d3db5a8c22505b75a97ea2f1634bdf1da6aaeaf7804fbf774005c0b151",
+ "valley/audio/r_c_cup.m4a": "c7529f6231371f7147695c6c09555e5945dc7b89ffe8a7f0bbeb045389f13df4",
+ "valley/audio/b_cup.m4a": "088424b5a47d722d9cc74328b2bd58b3467ab378b93f0d2b4c7aa670044fbea5",
+ "valley/audio/w_cup.m4a": "27400f8a31103fe979ca9c63ddbfed8f65b1f65a11f437e602a7fe93438aa905",
+ "valley/audio/l_c.m4a": "2c55b413b435c2269f6a2000a36e07afd8e1b3c7bb1bfae47fa0c79a8e83fa84",
+ "valley/audio/l_p.m4a": "f83ac54aa5e3c2c34613888adbda6f387a00fc5af11c639ac7b666958f8e12c1",
+ "valley/audio/c_catch.m4a": "d0752438cdce5b44996b0e09bfc219ba3e038e9318ad6b9bca6f72d3eca0228f",
+ "valley/audio/c_purr.m4a": "321cf20bb9a613299254fe26459e0deba053ff7d085ad0b6d5deeeeceb25b361",
+ "valley/audio/r_c_hot.m4a": "c4c1fa54f6e2999b1973e243722955dff5c76494e64adb05200eee91276df332",
+ "valley/audio/b_hot.m4a": "02afea9239a1b263717dad37c732a6e3b0a668df165040ab185c56d02bd11fd9",
+ "valley/audio/w_hot.m4a": "c8dfdb93294eb0ab9c1550ad7f7c5d1996b5ec9122d7b21f3721bcc9014e45bd",
+ "valley/audio/l_o.m4a": "e880c0ad7909385f28e75d9b0ba790d170a38fa18852a7520e9600645b3ba06e",
+ "valley/audio/c_melt.m4a": "afb91fd33af30d3a54bde4244220c77f5653383364be14bf4e8ee7ff89d68804",
+ "valley/audio/r_c_up.m4a": "8966ff928df75f407dd128b29cf0145669f3b73386c0d9739db2f84856ea5232",
+ "valley/audio/b_cat.m4a": "8bae37a5c4307a64d4e8ce055d63362301871bb5797d6bab7edef3d8d4a3d7d1",
+ "valley/audio/w_cat.m4a": "1fb1ba6d30ed5c14360f782a85c17c1430f7522d214f833b2c002d9572d6a4ff",
+ "shared/audio/l_a.m4a": "0aa83f630b068198c0af107f32cb4c9657c1d164a4e8070a5425ac3247e5787f",
+ "valley/audio/c_note.m4a": "282ede5f18d309622581f6ee1a6282e0ac254d37ad1d2dd953e9a5f35119f182",
+ "valley/audio/h_the.m4a": "fe03402f01656c6b1da690eeae5b45ed201f4aa5e8cd1ca3e35b744edf65319e",
+ "valley/audio/c_cat.m4a": "d7397f4e97c1b14467505b6b713b6a42718a15b63569fea4a0240ef834043f6a",
+ "valley/audio/v_is.m4a": "965562e70c4681b2545a386c7ebbdfc0026ad03c09fde474db1d70abfe3e168e",
+ "valley/audio/c_hot.m4a": "a1070d4f5854893bc7a5a9400ae69b698413e2bd877353b444ebcd01634b6b2e",
+ "shared/audio/c_s1.m4a": "cdff1cec1b1e871b7298a46b176fabee511373609f399fa64f814722d2d47078",
+ "valley/audio/r_c_cut.m4a": "839e7a6a35d9f2f2edffe787f461a25f10703d42c32b6f162c5bc88f4c2241f0",
+ "valley/audio/b_cut.m4a": "296b72721c2551bcfa03da41a3f1940563ce9323c3a6279733e637f816dbd386",
+ "valley/audio/w_cut.m4a": "6b9c28e3e3e9c42c732eae28978fb0c48da80f11f1cde3adf6cdf9a659639c9b",
+ "valley/audio/c_trim.m4a": "a248e99fb17b7a2c2fbf0100fd7202969bfc682dd1e41ee2878c7f55a98525aa",
+ "valley/audio/c_star.m4a": "8171e45b6e654e7412f6c4351f17892679add5aa722a5f6dd1fd12b12259cc5a",
+ "valley/audio/c_ran.m4a": "6e9418faacdd56566c7e1b9fd7178353a5b65028850cdc4a4cb75695e6697037",
+ "valley/audio/c_to.m4a": "eb47ca907473eac84398e48d59f363533558a46c4b0975f1f897786f05c5aaca",
+ "valley/audio/c_us.m4a": "c0d79da7fade9011d5ab6b38c7863e524e46be31f6f28da5cf671f46b2fb429e",
+ "shared/audio/c_s2.m4a": "c28f98ca66135637cc017d2acfdfe3be624cc185c2eda94f468cfce98e6ba825",
+ "valley/audio/c_all.m4a": "bf100fc230ca04e1a7c0d970d8940d78909b39b8e73f7caa32863b253d9cb4ba",
+ "valley/audio/c_end.m4a": "932a8fe0744389d5d616c4dddaad827864f8f7cfda85d2909c51a5fb0297829a",
+ "valley/audio/r_c_again.m4a": "3ca6ccd21c48e1dcb2daad6e8d0a21b7e396b5c000feb4bd4e0bea501d7813ec",
+ "valley/audio/r_c_hat.m4a": "cfae499eb7768735987488c8b6a7c5be71c1cfd9144925c6065e2c40768dd050",
+ "valley/audio/b_hat.m4a": "2e4b72cf1f4c7b77c4c472b3f12dad3231cc9b9e5de5212d98f3b31be9e9ca98",
+ "shared/audio/w_hat.m4a": "9d41aab93cea48c4763f1b4a134d43bf02023cedd0e60571ed059a14fac77ebb",
+ "valley/audio/c_hats.m4a": "656c63f1f244dd5f939e523a9401045bb94dc25de59eea23359106b8d52de5d7",
+ "valley/audio/c_more.m4a": "2b293701bd69fa8dcb9109ad22bbb98271f65f9c8415e46c61ae4330756e8dbd",
+ "valley/audio/c_hut.m4a": "063716748250df12e98c569f89c16518222109f76b2bdacdb98cad08aa763eb0",
+ "valley/audio/h_in.m4a": "017fb7a97455193593e1c9da3b38f92f029510c4d6fe12767ba1b33dc059d8da",
+ "valley/audio/h_a.m4a": "c17f738b74248058dc04f401ce07c82c06464e79a41893f3b34f9d514f6e601b",
+ "valley/audio/c_hat.m4a": "9173ec0ea925ed934498e6e9fa112a5b63ec5b001709930dcacd31ae17bff4eb",
+ "valley/audio/c_s3.m4a": "ade149307ffa795b44223a5e535fabe62943d07a3616d3aa5485883b4f8fc051",
+ "valley/audio/c_steal.m4a": "172dbed2568bdc71d2e4b40189c4d59ade12d67c6f640d789825092f67c436b3",
+ "valley/audio/r_c_run.m4a": "203755893d230485d9eb211f5624cc93ba94343fd0fe11d5c6969d7000164888",
+ "valley/audio/b_run.m4a": "f3d082b6204b767bd4faaf93520835823e83012100dbcc4f6d74f91448064235",
+ "valley/audio/w_run.m4a": "2ca66e0dd5e789b05887ae96aa9e1767299024a48622c51e7ec297455ab6bf93",
+ "valley/audio/l_r.m4a": "889d831a06454fed95b8f46aa6369bc569a483331c78f0b8347ba6e1872df6d7",
+ "valley/audio/r_c_hug.m4a": "fcd6ccc6ba9a93c10e79b451eeab685040d19c08de4d7ae231548a1c4b3c4e7e",
+ "valley/audio/b_hug.m4a": "2a4bfaf2e5aaff0e697ab827c2482017a17757130ce66ba567bcab7da18230a2",
+ "valley/audio/w_hug.m4a": "5f9c8a64e74310dd1cfb92271ef55bccd100235c45c28369f4240ca2340a6563",
+ "valley/audio/l_g.m4a": "366dc9c825df263a03b6468d2bfd8a1e834d66b04336c59a861a09200653416e",
+ "valley/src/gen/catbody.json": "28a17807f06a6ad9dcaa799ab28bf4c789bb239f468bd52ec09cbd0197a19420",
+ "valley/src/gen/cathead.json": "3ee0ff6b7b414235a5265e018b558701073eff93c668712994187da74bab65b4",
+ "valley/src/gen/pig.json": "e43c800022ba20647a516b778b33a8c190abbb36f45f0d9d2f38aecba14e8088",
+ "valley/src/gen/fish.json": "03e933be5cbf02bbde9042d0c29b8ebbba7041576935435a5899562309094a15",
+ "valley/packs/cat.json": "e76b4b5d23ca170ee23ca757c08a3e014b9c4e0a1e49d7d1c707b2b2fc2009cc",
+ "valley/audio/r_h_night.m4a": "dc2a6fc758fcb51ef3467b74322ee27af32d0a113e4a9f530789e95670fce0af",
+ "valley/audio/h_book.m4a": "decc25b678d35e6dcd638dfb00d4a7b8520dee8d2e822f53cffbe409bd090a04",
  "valley/audio/r_h_what.m4a": "9d18ad2cbfbd2fd29511b73e868fc042341a0d903ab189d0b9f1a5b81cde7118",
  "valley/audio/h_new.m4a": "70215dd95a6b39d317e4dc68d53fe156010a20139af848acf1912d5bcee804b5",
  "valley/audio/r_h_rude.m4a": "d57d6e5c52d1fbf2767cb7748e8e46077dee4ccda4a98b6af58e616d067a71fe",
@@ -1228,8 +1347,6 @@ const HASHES = {
  "valley/audio/r_h_map.m4a": "53922abf7285b197cbf4051256576259ce5f2a46bc4bc27f31ebf1ac70f78f72",
  "valley/audio/b_map.m4a": "f7d0e297f2ce71e7bb11f5088dde251ba1d7d45b8b9c905fb3ad0d43fda435dd",
  "valley/audio/w_map.m4a": "82d329ce938529c9d639112a2ab6a931691d878be3e71e26a5dc948e9b095471",
- "shared/audio/l_a.m4a": "0aa83f630b068198c0af107f32cb4c9657c1d164a4e8070a5425ac3247e5787f",
- "valley/audio/l_p.m4a": "f83ac54aa5e3c2c34613888adbda6f387a00fc5af11c639ac7b666958f8e12c1",
  "valley/audio/h_label.m4a": "9a0f39e3ae21dd947919ee69b3ae56a8eef5f79607c1c7a4300db54addf17d71",
  "valley/audio/b_pup.m4a": "0792b97d44a5f4f8de281563faa178e2e49b78733aa3842bfb475ac3aa725fb4",
  "valley/audio/h_pup.m4a": "55aa3fac3fa0c0117cc80a1dc5185124e55ba5a00e9fed4f6981930fec115635",
@@ -1248,7 +1365,6 @@ const HASHES = {
  "valley/audio/r_h_nap.m4a": "a004001c68d3aed650aa714dfc977d43096c7d8161783a1ea963624fc17205f9",
  "valley/audio/b_nap.m4a": "6d3fba3e8fd531a207e4b1f893c16fdb9112c1c8187b0bbf908e03dc4cba3367",
  "valley/audio/w_nap.m4a": "02bc20b7d7475bbd2756d87dffe645bd66a2bd72d89e1dbe42823a4b72ddaab2",
- "valley/audio/h_the.m4a": "fe03402f01656c6b1da690eeae5b45ed201f4aa5e8cd1ca3e35b744edf65319e",
  "valley/audio/h_naps.m4a": "3366b2055bb7a14707c78260226d4ca9df4eb790806f25f5589898ba9670da14",
  "shared/audio/h_s1.m4a": "02d62f8269af1d82733cc04fbdae86150ff591ba966c91e2efce42b138c7b9c5",
  "valley/audio/h_end.m4a": "e6a6f54093d774ced1e7fd423aa4392b9a8ba75cf49ed00dc8521b76a7c13905",
@@ -1266,8 +1382,6 @@ const HASHES = {
  "valley/audio/b_tin.m4a": "a0228bc45b7a2a14b9ab05d22af2d1451b5ba90c71f3e4c8d8623e6b49cc7eb6",
  "valley/audio/w_tin.m4a": "2691b547161c9bf0d66c0aad053697700698b7a4bf9a94f79800ad484b8e4b21",
  "valley/audio/r_h_stuck.m4a": "634c271290cc0a6f31939566e145ffea14cccc63500fb30bf886d0f807766fe4",
- "valley/audio/h_in.m4a": "017fb7a97455193593e1c9da3b38f92f029510c4d6fe12767ba1b33dc059d8da",
- "valley/audio/h_a.m4a": "c17f738b74248058dc04f401ce07c82c06464e79a41893f3b34f9d514f6e601b",
  "valley/audio/h_pan.m4a": "0de0598c24c7d4e0850c6c403eee74a2c410ea190e84774d5dc4bd4a595414f6",
  "valley/audio/h_s2.m4a": "eb37cb456c0319ad312a0ddacaadf38f846b6e79ae0ff4c96d6f1e6cff235f66",
  "valley/audio/r_h_small.m4a": "85839727ecca7288364584307b77b4ae149e1017df42c08828182f9dd573d3b6",
@@ -1282,17 +1396,14 @@ const HASHES = {
  "valley/audio/r_v_dig.m4a": "948cfff73cd6611c6bfced0fd06234a788ea35ce31dbdafb5aa18de486eb9886",
  "valley/audio/b_dig.m4a": "4716d7872ecd747a85ea5effd830e1c30cd71dc02d3538b12f14f03c8e782409",
  "valley/audio/w_dig.m4a": "2d5217dc59b7f0fd93c7463e6dbbdcb9338baccb0fb32283c35fda5e49607e87",
- "valley/audio/l_g.m4a": "366dc9c825df263a03b6468d2bfd8a1e834d66b04336c59a861a09200653416e",
  "valley/audio/v_sorry.m4a": "4b7e4b8a8af13fe2879d54a3554955b2cbff0fc26d7a735f7fc8251fd029d89a",
  "valley/audio/v_same.m4a": "a95a05923c3bb052888568c38aeef1cada4893cbf5facbfa7717c411e22e7509",
  "valley/audio/r_v_slosh.m4a": "fa1159d69495495e1df1c450d670dfa3bac6f1a8085d63bcd54ae918d34717b5",
  "valley/audio/v_it.m4a": "acb7e3b2b397ec912275ff2a869b346719f139ee3ad2be748388de47fe9fa296",
- "valley/audio/v_is.m4a": "965562e70c4681b2545a386c7ebbdfc0026ad03c09fde474db1d70abfe3e168e",
  "valley/audio/v_pot.m4a": "24ce4c8f4e6b979f298f922ff65fb9fc4607fc022354dddb98239fdfc1a70de2",
  "valley/audio/v_s1.m4a": "f0076ee98d2a7a3bb31eeffb6e3fb90dd172dc45977e5db05d4024e461902c18",
  "valley/audio/b_pot.m4a": "3e2087703f3902be94ec2f17b8f7beaa12bf07c121f91904245a5c7049a917f8",
  "valley/audio/w_pot.m4a": "5f4d331e22c3ff87185bf489927ac3f1da7b9d6f155f991aa3f77b609063a9a0",
- "valley/audio/l_o.m4a": "e880c0ad7909385f28e75d9b0ba790d170a38fa18852a7520e9600645b3ba06e",
  "valley/audio/r_v_home.m4a": "3a69ccbd3ffc384150b63a9f6d8fa29ce02ee31f42a8156248825e4a7d1bdc9f",
  "valley/audio/v_lead.m4a": "fb0b8589df0864402d93deb160e5bf4ad34181df70de2d05e5a9aade0a658468",
  "valley/audio/v_end.m4a": "2eb5ab033ec02043aad8f84538c04862d6a11dbd5fb871ac69f9ddee44eedb2e",
@@ -1313,12 +1424,10 @@ const HASHES = {
  "valley/audio/v_top.m4a": "ec9637325ce70bc9280dcad2a25161c513664b60448bb43341b9632c445a2fe0",
  "valley/audio/v_s3.m4a": "e05a5c6776b38243f3e9e9487fbc5490a559ad1b627d64618c9b6120469c9780",
  "valley/audio/r_v_bath.m4a": "3f63c920189b7e5b8197ded0d8174bf45c567bfc47a43afd43a0865be9f1dae4",
- "valley/src/gen/pig.json": "e43c800022ba20647a516b778b33a8c190abbb36f45f0d9d2f38aecba14e8088",
- "valley/src/gen/fish.json": "03e933be5cbf02bbde9042d0c29b8ebbba7041576935435a5899562309094a15",
  "valley/packs/river.json": "737ad55609a0aedd96159f3d457e84375a0546956615cc0df26169844cfea8ea",
  "valley/loading.webp": "9070677650905dcd2f41e27e0381c8789852a1d0dd4c77317c88008d2fa230cb",
  "valley/start.js": "2860a25daa825970bd440f714de6c6e9dce242b35e7ee8bb40d6d0a1e1a56f7c",
- "valley/index.html": "ea5e27f88e174abefdd954230b00f410d0c00c04d317d880720ae5a3dae0521e",
+ "valley/index.html": "94d703c77ce0b113c62d8f29684f24098ca4c2b802f0b354eedae4f2963d52ee",
  "house/src/film.js": "64e4c0f4d3b0bf00383f820ebd7bdb75dde5259f95db09d66370a6d630f30ea7",
  "house/src/bake.js": "f73d90d4a6ed8afb73e7c8508fc31040b83c05d6d0979fae635dccde29741c2d",
  "house/src/eyes.js": "e99744734aae59beba6830a99b576d4d74d6e20d687dbbfd9d167593597c245c",
@@ -1398,7 +1507,7 @@ const HASHES = {
  "house/src/gen/shapes.bin": "532c59fd4967bbad67d45cccdb55c60a9debc72ae2a2d93bf4114025b1e31e96",
  "house/start.js": "3471abfa1fa516d1af752ba0666ff9d7e15af92c1540099d06e9148878011fdb",
  "house/index.html": "7176ba5d94921c89b8c55e3e256431ce24daaee24f8df6cf2bb7e1c39ffab15d",
- "books/src/found-clips.js": "e973c43f0fd34061d55c3c624fec5483e643632da801793a2494b0f73890a8e3",
+ "books/src/found-clips.js": "1f99116b0761c8f8f743223317431dc092d468e165683d84e8f316f68b834977",
  "books/src/found-books.json": "f23908fb1ee56ec8999603a0effc485544e405ebd338b0d097ae00143e6ba147",
  "books/src/film.js": "29a44d122afb4e08ebfb4ad0e9411db3158525598673047ec6e571171ec4bbff",
  "books/src/eyes.js": "f1ea34ab6aa6103b1a0dba73b057eba8b454ca8c225980b42672b5245bc523a9",
@@ -1549,7 +1658,6 @@ const HASHES = {
  "books/audio/clips/b3_8_s0.m4a": "755ce4d216b6d40df32efa9c7f8d5116365a17aeef0cb513e2df88265376c880",
  "books/audio/clips/b3_title.m4a": "7b1ab9d6207d5ea855522e8280911b181991214955f746618102da3605cc80b3",
  "books/audio/clips/b4_1_n.m4a": "5a04131e3e3a35628617e03380275f5a77034737633a43a2e5e9039c0b1c9e93",
- "books/audio/clips/b4_1_s0.m4a": "cdff1cec1b1e871b7298a46b176fabee511373609f399fa64f814722d2d47078",
  "books/audio/clips/b4_2_n.m4a": "2a4490ceeddb157c2b053ede08b3e4ba698699f9648f7b4aafdffbe19146eb2e",
  "books/audio/clips/b4_2_s0.m4a": "33a5ed5a1f3fcbb632134d060b6787e562a3e5ae8637bb30ab8ded9a2c02fdd9",
  "books/audio/clips/b4_3_n.m4a": "d4d6101725b13e545adb6e877135538e2d2efd04935d5d27300b883d55df1876",
@@ -1566,10 +1674,8 @@ const HASHES = {
  "books/audio/clips/b4_6_n.m4a": "8bcf12a1973bbba26c422a399ec4f7e989d1b692cac6ca7fd11a1573f0ea09a5",
  "books/audio/clips/b4_6_s0.m4a": "8c1e599ee210631099f6ff820f74c78b1e8a3f94b79d7a37f7d209cc4c7c2f9c",
  "books/audio/clips/b4_7_n.m4a": "f2ec58c133357642610b30d5e24eaa6ac0f8cbcd2970bca9a96c4e525c92a0e2",
- "books/audio/clips/b4_7_s0.m4a": "c28f98ca66135637cc017d2acfdfe3be624cc185c2eda94f468cfce98e6ba825",
  "books/audio/clips/b4_7_s1.m4a": "622a6f9995dc1a89385e0822cec313bc41e1f44a30d827d92722ceb06d302cb5",
  "books/audio/clips/b4_8_n.m4a": "a596e940d2eaa3bf47a259a0e14687dd853ab96f752774c57e2c0f3d0b98efc8",
- "books/audio/clips/b4_8_s0.m4a": "cdff1cec1b1e871b7298a46b176fabee511373609f399fa64f814722d2d47078",
  "books/audio/clips/b4_title.m4a": "33a5ed5a1f3fcbb632134d060b6787e562a3e5ae8637bb30ab8ded9a2c02fdd9",
  "books/audio/clips/b5_1_n.m4a": "7eed73ae9c8c62cdd7fadf73c4b67a03404b28e625535e38cba73d8937027829",
  "books/audio/clips/b5_1_s0.m4a": "c61fe70c49777dece2a114142f7535eff46815bf62f2fc9cce5fc2676fb744a2",
@@ -2005,14 +2111,13 @@ const HASHES = {
  "stomp/audio/w_ant.m4a": "15ac9f1ea302e0ec75493e97ad5609c64913bcc1d47022bf0128aa81f7d0f219",
  "stomp/audio/w_dad.m4a": "245a843cb10c7a83f23b43dd062b67ada1d34cd4597821d772f72c3830bc4a3c",
  "stomp/audio/w_ham.m4a": "8f2beb4740f1c8d096cd1cbb246333a7f68c2f80ad487099e43f4bba476994ec",
- "stomp/audio/w_hat.m4a": "9d41aab93cea48c4763f1b4a134d43bf02023cedd0e60571ed059a14fac77ebb",
  "stomp/audio/w_hum.m4a": "171df253a607684338b6d6116d9f37875830e643b06cd57b91927665b3b88538",
  "stomp/audio/w_mad.m4a": "06151e123695bb82e052f80e2ecb3346fca0c03dca445adad0dcd336a80a96bd",
  "stomp/audio/w_man.m4a": "09497b877e5ecd40f150116316861f5399163af997828598a1a6e3c645096c67",
  "stomp/audio/w_sad.m4a": "42ad19fc9f56a13840c7554e29ad3112d2f959e827bba2ca6bf764209dfc3d39",
  "stomp/audio/w_sat.m4a": "b8625ac3c49b48971b53bb7950d1b13243a896d53fd60e6ca8b22b0f2a213676",
  "stomp/audio/w_tan.m4a": "d664833f7bfc12756eab06cf1503cc854de6a59dcc0cfcc3d3f5e8d57ac6f8bc",
- "stomp/src/clips.js": "5126e6c6f23c38d646ee92d4e133f695fbcfa60d6125aa4537a3110fe84521f3",
+ "stomp/src/clips.js": "5b3a71c19211b154c0c06f649c237aef1e49440cc664c3f65b4f024ffc05e61e",
  "stomp/src/audio.js": "6295352833ec81a518d1a19df769c090b9477561c432fb4b7ee2f7956c5229f8",
  "stomp/src/check.js": "08760c1fbb491e19ca09765bc43f3a6bc538dc1fdde0c26fdffdb3ff3238a7fd",
  "stomp/src/save.js": "1e414a3b4f066d17d5c7509ce3b622ae2fb151fd72137b5a489712c1307cbfa7",
@@ -2095,6 +2200,38 @@ async function lookAgain(cache) {
 
 const olderNames = async () => (await caches.keys()).filter(k => k.startsWith(PREFIX) && k !== NAME);
 
+/* ---- two versions side by side, for a short while ----
+   When a new version takes over, a page of the former one may still be open, or be opening at that very moment.
+   Such a page goes on getting the files of its own version, so no page ever mixes two. The former copy is removed
+   when none of its pages is left. Pages (and their workers) opened by this version are noted in its own copy. */
+const note = id => address('__client/' + id);
+// Which copies are former ones is written down once, at the end of the install: when this version takes over, the first
+// pages ask for files before 'activate' has finished. Any other copy that turns up later
+// is a NEWER version still being fetched: no page may be served from it, and it must not be deleted.
+const FORMER = address('__former');
+let former = null;
+const formerCopies = () => former ||= (async () => {
+  const r = await (await caches.open(NAME)).match(FORMER), there = await caches.keys();
+  return r ? (await r.json()).filter(name => there.includes(name)) : [];
+})();
+const noteOurs = async id => { if (id && (await formerCopies()).length) await (await caches.open(NAME)).put(note(id), new Response('')); };
+async function copyOf(id) { // the copy a page belongs to; null: this version
+  const older = await formerCopies();
+  if (!older.length || !id || await (await caches.open(NAME)).match(note(id))) return null;
+  for (const name of older) { const c = await caches.open(name); if (await c.match(note(id))) return c; }
+  return caches.open(older[0]); // the first version did not write notes
+}
+async function dropFormerCopies() {
+  const older = await formerCopies();
+  if (!older.length || self.registration.installing || self.registration.waiting) return;
+  const mine = await caches.open(NAME);
+  for (const c of await self.clients.matchAll({ type: 'all', includeUncontrolled: true })) if (c.url.startsWith(self.registration.scope) && !await mine.match(note(c.id))) return;
+  for (const name of older) await caches.delete(name);
+  await mine.delete(FORMER);
+  former = null;
+  for (const r of await mine.keys()) if (r.url.startsWith(address('__client/'))) await mine.delete(r);
+}
+
 // Fetch one file, or take it from an older copy when it has not changed. A file that does not match its hash is refused.
 async function keep(cache, older, file) {
   const url = address(file), want = HASHES[file];
@@ -2108,13 +2245,31 @@ async function keep(cache, older, file) {
   await cache.put(url, new Response(bytes, { headers: { 'content-type': r.headers.get('content-type') || 'application/octet-stream', 'x-sha256': want } }));
 }
 
+// A nearly full tablet: his drawings come first. While files are fetched, 12 MB are kept free by a file of that size, which goes away at the end.
+// If the tablet is full before that, the pages that are not complete (or the whole newer version) are given back, and the app goes on as it was.
+// (The browser's own answer to "how much is free" is no help: it says the same on every tablet.)
+const FREE = address('__free');
+async function leavingRoom(work, giveBack) {
+  const cache = await caches.open(NAME);
+  try { await cache.put(FREE, new Response(new Uint8Array(12e6))); await work(); }
+  catch (e) { if (e.name === 'QuotaExceededError') await giveBack(cache); throw e; }
+  finally { await cache.delete(FREE); }
+}
+async function onlyCompletePages(cache) {
+  const wanted = new Set();
+  for (const unit in UNITS) if (await isComplete(cache, unit)) for (const file of UNITS[unit]) wanted.add(address(file));
+  for (const r of await cache.keys()) if (!wanted.has(r.url) && !r.url.includes('/__')) await cache.delete(r);
+}
+
 async function takeUnit(unit) {
   const cache = await caches.open(NAME);
   if (await isComplete(cache, unit)) return;
   const older = await Promise.all((await olderNames()).map(k => caches.open(k)));
   const files = [...UNITS[unit]];
   // four at a time, so the page that is being played keeps most of the tablet and the wifi
-  await Promise.all([1, 2, 3, 4].map(async () => { while (files.length) await keep(cache, older, files.shift()); }));
+  const done = await Promise.allSettled([1, 2, 3, 4].map(async () => { try { while (files.length) await keep(cache, older, files.shift()); } catch (e) { files.length = 0; throw e; } }));
+  const failed = done.find(d => d.status === 'rejected')?.reason;
+  if (failed) throw failed;
   await cache.put(mark(unit), new Response('complete'));
   complete.add(unit);
 }
@@ -2123,7 +2278,10 @@ async function takeUnit(unit) {
 self.addEventListener('install', event => event.waitUntil((async () => {
   const need = new Set(['start']);
   for (const name of await olderNames()) { const c = await caches.open(name); for (const unit in UNITS) if (await c.match(mark(unit))) need.add(unit); }
-  for (const unit of need) await takeUnit(unit);
+  const all = async () => { for (const unit of need) await takeUnit(unit); };
+  if ((await olderNames()).length) await leavingRoom(all, () => caches.delete(NAME)); else await all();
+  await (await caches.open(NAME)).put(FORMER, new Response(JSON.stringify(await olderNames())));
+  former = null;
 })()));
 
 // The test valley and its race lived at this same address before this app. Their kept copies are of no use any more.
@@ -2137,22 +2295,48 @@ async function dropFormerValley() {
 }
 
 self.addEventListener('activate', event => event.waitUntil((async () => {
-  for (const name of await olderNames()) await caches.delete(name);
   await dropFormerValley();
   await self.clients.claim();
 })()));
 
+/* ---- when a new version takes over ----
+   Never while a child looks at the app. The change is not safe then: Chrome may wait with it until the old worker is free, the next request
+   sets it off, and that request is lost. When it was the opening of a page, the child looked at the cover picture for ever.
+   Changing pages is not enough either: the next page is there before the last one has gone, so a new version would wait for ever on a
+   tablet where the app is never closed. So the moment is: the app is open but out of sight (home button, screen off) for a good second.
+   A browser closes a worker that is busy for more than 5 minutes, so it looks for less than that; the next opening asks again. */
+let turn = 0;
+async function changeUnseen(seconds) {
+  const mine = ++turn;
+  for (let looks = 0, unseen = 0; looks < seconds * 2 && mine === turn; looks++) {
+    const pages = (await self.clients.matchAll({ type: 'window', includeUncontrolled: true })).filter(c => c.url.startsWith(self.registration.scope));
+    // no page at all: one may be opening at this very moment
+    unseen = pages.length && pages.every(c => c.visibilityState === 'hidden') ? unseen + 1 : 0;
+    if (unseen === 3) return self.skipWaiting();
+    await new Promise(r => setTimeout(r, 500));
+  }
+}
+
 // The rest arrives quietly: the page that was chosen first, then the others.
 let filling = null;
 async function fill(first) {
-  try { await lookAgain(await caches.open(NAME)); for (const unit of [first, ...Object.keys(UNITS)]) if (UNITS[unit]) await takeUnit(unit); }
+  try {
+    const cache = await caches.open(NAME), open = [];
+    await lookAgain(cache);
+    for (const unit of new Set([first, ...Object.keys(UNITS)])) if (UNITS[unit] && !await isComplete(cache, unit)) open.push(unit);
+    if (open.length) await leavingRoom(async () => { for (const unit of open) await takeUnit(unit); }, onlyCompletePages);
+  }
   catch (e) { self.registration.update().catch(() => { }); } // offline, or a newer version is out; tried again at the next opening
 }
 
 self.addEventListener('message', event => {
   const m = event.data && typeof event.data === 'object' ? event.data : {};
-  // 'next time' is what the page of the former test valley says when a new version has arrived
-  if (m.takeOver || event.data === 'next time') self.skipWaiting();
+  // takeOver: the open start page of the first two builds asks for the change. unseen: a page of a later build has just gone out of sight.
+  if (m.takeOver) event.waitUntil(changeUnseen(280));
+  if (m.unseen) event.waitUntil(changeUnseen(20));
+  // 'next time' is what the page of the former test valley says when a new version has arrived.
+  if (event.data === 'next time') self.skipWaiting();
+  if ('fill' in m) event.waitUntil(dropFormerCopies());
   if ('fill' in m) event.waitUntil(filling ||= fill(m.fill).finally(() => { filling = null; }));
   if (m.status) event.waitUntil((async () => {
     const cache = await caches.open(NAME), have = [];
@@ -2168,6 +2352,12 @@ self.addEventListener('fetch', event => {
   const file = fileOf(url);
   if (!(file in HASHES)) return;
   event.respondWith((async () => {
+    if (request.mode === 'navigate') await noteOurs(event.resultingClientId);
+    else {
+      const before = await copyOf(event.clientId), r = before && await before.match(address(file));
+      if (r) return r;
+      if (!before && event.resultingClientId) await noteOurs(event.resultingClientId); // a worker of one of our pages
+    }
     // which page asks? shared files are served from the copy only if that page is complete
     let from = file;
     if (request.mode !== 'navigate') { const c = event.clientId && await self.clients.get(event.clientId); if (c) from = fileOf(new URL(c.url)); }

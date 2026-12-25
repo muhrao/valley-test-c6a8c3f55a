@@ -1,6 +1,6 @@
 Every file in this folder.
-Offline copy e211a435a2e3. Columns: file | bytes | sha256 | what it is | made from (folders inside app/v2/design/)
-The tested copies the parts were taken from: valley = world3d/publish5/, house = dollhouse3d/publish2/, books = books3d/publish2/, race = racer/publish/, stomp = stomp/publish/, camera = toycam/publish/
+Offline copy f42f766f399f. Columns: file | bytes | sha256 | what it is | made from (folders inside app/v2/design/)
+The tested copies the parts were taken from: valley = world3d/publish6/, house = dollhouse3d/publish2/, books = books3d/publish2/, race = racer/publish/, stomp = stomp/publish/, camera = toycam/publish/
 
 LICENSES.md | 1015 | e344b0234178ae74b91b50321fd7d7e63c1b6c341e1421b762882e1b03632f5f | licences of everything in this folder | joined/LICENSES.md
 audio/album.m4a | 6068 | 4bf10aa3d9e0de48d508bed3be23065d48a036a645fb3608c7ae4d822e9c2b9e | voice clip "album" | joined/audio/album.m4a (made by joined/audio/render.py)
@@ -87,7 +87,6 @@ books/audio/clips/b3_8_n.m4a | 21963 | 075d33e05616c3cc5b41a363eca12167ee69794ea
 books/audio/clips/b3_8_s0.m4a | 6592 | 755ce4d216b6d40df32efa9c7f8d5116365a17aeef0cb513e2df88265376c880 | voice clip "b3_8_s0" | books3d/audio/clips/b3_8_s0.m4a
 books/audio/clips/b3_title.m4a | 6981 | 7b1ab9d6207d5ea855522e8280911b181991214955f746618102da3605cc80b3 | voice clip "b3_title" | books3d/audio/clips/b3_title.m4a
 books/audio/clips/b4_1_n.m4a | 21029 | 5a04131e3e3a35628617e03380275f5a77034737633a43a2e5e9039c0b1c9e93 | voice clip "b4_1_n" | books3d/audio/clips/b4_1_n.m4a
-books/audio/clips/b4_1_s0.m4a | 6442 | cdff1cec1b1e871b7298a46b176fabee511373609f399fa64f814722d2d47078 | voice clip "b4_1_s0" | books3d/audio/clips/b4_1_s0.m4a
 books/audio/clips/b4_2_n.m4a | 18987 | 2a4490ceeddb157c2b053ede08b3e4ba698699f9648f7b4aafdffbe19146eb2e | voice clip "b4_2_n" | books3d/audio/clips/b4_2_n.m4a
 books/audio/clips/b4_2_s0.m4a | 6238 | 33a5ed5a1f3fcbb632134d060b6787e562a3e5ae8637bb30ab8ded9a2c02fdd9 | voice clip "b4_2_s0" | books3d/audio/clips/b4_2_s0.m4a
 books/audio/clips/b4_3_n.m4a | 25033 | d4d6101725b13e545adb6e877135538e2d2efd04935d5d27300b883d55df1876 | voice clip "b4_3_n" | books3d/audio/clips/b4_3_n.m4a
@@ -104,10 +103,8 @@ books/audio/clips/b4_5_s2.m4a | 6635 | f5f125cca8a241e425e725b4dc218faa230a9f7aa
 books/audio/clips/b4_6_n.m4a | 18011 | 8bcf12a1973bbba26c422a399ec4f7e989d1b692cac6ca7fd11a1573f0ea09a5 | voice clip "b4_6_n" | books3d/audio/clips/b4_6_n.m4a
 books/audio/clips/b4_6_s0.m4a | 8048 | 8c1e599ee210631099f6ff820f74c78b1e8a3f94b79d7a37f7d209cc4c7c2f9c | voice clip "b4_6_s0" | books3d/audio/clips/b4_6_s0.m4a
 books/audio/clips/b4_7_n.m4a | 14357 | f2ec58c133357642610b30d5e24eaa6ac0f8cbcd2970bca9a96c4e525c92a0e2 | voice clip "b4_7_n" | books3d/audio/clips/b4_7_n.m4a
-books/audio/clips/b4_7_s0.m4a | 7021 | c28f98ca66135637cc017d2acfdfe3be624cc185c2eda94f468cfce98e6ba825 | voice clip "b4_7_s0" | books3d/audio/clips/b4_7_s0.m4a
 books/audio/clips/b4_7_s1.m4a | 8582 | 622a6f9995dc1a89385e0822cec313bc41e1f44a30d827d92722ceb06d302cb5 | voice clip "b4_7_s1" | books3d/audio/clips/b4_7_s1.m4a
 books/audio/clips/b4_8_n.m4a | 5283 | a596e940d2eaa3bf47a259a0e14687dd853ab96f752774c57e2c0f3d0b98efc8 | voice clip "b4_8_n" | books3d/audio/clips/b4_8_n.m4a
-books/audio/clips/b4_8_s0.m4a | 6442 | cdff1cec1b1e871b7298a46b176fabee511373609f399fa64f814722d2d47078 | voice clip "b4_8_s0" | books3d/audio/clips/b4_8_s0.m4a
 books/audio/clips/b4_title.m4a | 6238 | 33a5ed5a1f3fcbb632134d060b6787e562a3e5ae8637bb30ab8ded9a2c02fdd9 | voice clip "b4_title" | books3d/audio/clips/b4_title.m4a
 books/audio/clips/b5_1_n.m4a | 19949 | 7eed73ae9c8c62cdd7fadf73c4b67a03404b28e625535e38cba73d8937027829 | voice clip "b5_1_n" | books3d/audio/clips/b5_1_n.m4a
 books/audio/clips/b5_1_s0.m4a | 4968 | c61fe70c49777dece2a114142f7535eff46815bf62f2fc9cce5fc2676fb744a2 | voice clip "b5_1_s0" | books3d/audio/clips/b5_1_s0.m4a
@@ -469,7 +466,7 @@ books/src/data/index.js | 1279 | d5b97bb5c6b044e52726a0777b9a536822cb08f359fc3bd
 books/src/eyes.js | 5324 | f1ea34ab6aa6103b1a0dba73b057eba8b454ca8c225980b42672b5245bc523a9 | Big wet eyes. One shader for Rexie, the small animals and the child's drawings. | books3d/src/eyes.js
 books/src/film.js | 16988 | 29a44d122afb4e08ebfb4ad0e9411db3158525598673047ec6e571171ec4bbff | The "film look": one shared light model, soft shadows, haze, depth blur, glow and grading. | books3d/src/film.js
 books/src/found-books.json | 16588 | f23908fb1ee56ec8999603a0effc485544e405ebd338b0d097ae00143e6ba147 | the words of the books | story/books.json
-books/src/found-clips.js | 19740 | e973c43f0fd34061d55c3c624fec5483e643632da801793a2494b0f73890a8e3 | list of the voice clips of the books | written by joined/build.mjs
+books/src/found-clips.js | 19743 | 1f99116b0761c8f8f743223317431dc092d468e165683d84e8f316f68b834977 | list of the voice clips of the books | written by joined/build.mjs
 books/src/gen/ant.json | 144571 | b729e0a221a4a784917e42ed4b1fb125184759d39631cc06c2c74e5510dbea69 | 3D model: numbers of a shape, as plain JSON | books3d/src/gen/ant.json
 books/src/gen/apple.json | 41159 | 0971c7f6daa85e466b4120fb27ecb207153f624be60d7219a81d2acd12a50358 | 3D model: numbers of a shape, as plain JSON | books3d/src/gen/apple.json
 books/src/gen/basket.json | 112119 | 115c618ad5b4ec3e96f8fbc6f76a8fda431db21b8f200f16570a05698f46e868 | 3D model: numbers of a shape, as plain JSON | books3d/src/gen/basket.json
@@ -588,10 +585,10 @@ camera/src/gen/shapes.bin | 740211 | b864831ff43ec2e908fa37b11c29988550decee8382
 camera/src/kit.js | 9003 | 17fa74ba23f0d25874ef61cbf1b238e8346271bfd93e6e241f8241381b194437 | Small modelling kit: swept tubes, lathes, soft boxes. Works in the browser and at build time (three is plain maths here). | toycam/src/kit.js
 camera/src/leftover.js | 10052 | 725549c55bbc15eb2e0bc146160ab75bf8813bcbe2cac4a1695b365ddad34a3e | Leftover floor inside a finished cut (between legs, under arms). It is only OFFERED: he takes it away with one tap, or leaves it. | toycam/src/leftover.js
 camera/src/main.js | 16746 | a3033e02609c5e0f8bb2b632b526f03480ef70c070f117cbf2c59a541e8bcf6b | The stage: the sunny valley, Rexie, a little bed, and his toy. | toycam/src/main.js
-camera/src/page.js | 22394 | cc297cfad0ffe8328996090d8276dcbc1f371ac9f0cb79bb192009caadbe6eb4 | One coloring page from the cut-out: find the toy's real parts by colour (not by light and shade), smooth their borders, draw every border as one thick | toycam/src/page.js
+camera/src/page.js | 22394 | cc297cfad0ffe8328996090d8276dcbc1f371ac9f0cb79bb192009caadbe6eb4 | One coloring page from the cut-out: find the toy's real parts by colour (not by light and shade), smooth their borders, draw every border as one thick | joined/fixed/camera/src/page.js
 camera/src/rexie.js | 16008 | 7ab50983bb891fcf0cfeaae9d9123adf009cd8af1e412f039f3464d425137fb1 | Rexie: skeleton, moods, walk, dance. Every channel is a spring, so parts follow through and settle. | toycam/src/rexie.js
 camera/src/save.js | 4402 | ec068f1bf04101c2329ab8c4d3174d441975d9f7e2bc0a5bfb238eb045b4a330 | Everything he makes stays on this tablet, in its own little database. Each toy has its own record, so nothing can write over another. | toycam/src/save.js
-camera/src/screens.js | 27654 | 110ffff1128b7e619a1a4f14e52be15d15f402d382f3191bfa2f2ae7d6535b16 | The flat screens: camera, circle, tidy up, the shelf of toys, the coloring page. Pictures stay in this page's memory and on this tablet; nothing here  | toycam/src/screens.js
+camera/src/screens.js | 27654 | 110ffff1128b7e619a1a4f14e52be15d15f402d382f3191bfa2f2ae7d6535b16 | The flat screens: camera, circle, tidy up, the shelf of toys, the coloring page. Pictures stay in this page's memory and on this tablet; nothing here  | joined/fixed/camera/src/screens.js
 camera/src/sdf.js | 3589 | f1238e30bbddb9d057f501309ea2c9926646d1e70ad21df9bb900c2a556f1397 | Small sculpting kit: distance shapes, smooth joins, and "surface nets" to turn them into a mesh. | toycam/src/sdf.js
 camera/src/sets.js | 35303 | 60ce9f003d1a325ea775a34aad35dfa3da2c31bf1928f9890cc308caacc98e54 | The house: five sets built in code. Each room is one mesh (so it is cheap), with soft corners worked out when it loads. | toycam/src/sets.js
 camera/src/toy.js | 17336 | b29252c2aa068ca6d56a236987aab558432d8009f18c15881cb9bd42ab356c52 | A finished toy, alive. This file knows nothing of the camera: it takes a saved toy and the "film look" of the world it goes to (the valley's or the do | toycam/src/toy.js
@@ -675,7 +672,7 @@ house/src/world.js | 39790 | 7b85431168adc4f08f8e1910b9398af37a112b4db61994cac2e
 house/start.js | 435 | 3471abfa1fa516d1af752ba0666ff9d7e15af92c1540099d06e9148878011fdb | starts this part | written by joined/build.mjs
 index.html | 12068 | 2c7e20924cd9eb71eb3027a6775f8ce0389b2d67682ebf9ef7ff2445b5117e16 | the start page: two doors and four pictures | joined/src/start.html
 join.css | 2240 | 470c883fb1d116986299e95f0f21472f7d2e476d984d8adacead2d34f323812d | The moving picture between pages (#jc) and the one way home (#jhome), the same in every part.  | joined/src/join.css
-join.js | 10268 | 75541aa512ee1b2bba1f3eebd36bc4c3f72472fb26a058637577400bf507b36c | The same few things in every page: the moving picture between pages, one way home, starting a part, and the offline copy. | joined/src/join.js
+join.js | 10688 | 5fc6040002696d0221da0de38d2461f6adec0a89b4679c469723a0e360022906 | The same few things in every page: the moving picture between pages, one way home, starting a part, and the offline copy. | joined/src/join.js
 learned.js | 2545 | fdae61843dbd4dca2976246addbc22c4b1f49db543cdb4c103749e5a4aa505ed | What was learned on this tablet, in plain words. It only reads, and says no more than the records say. | joined/src/learned.js
 lib/three-LICENSE.txt | 1081 | 8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc | licence of three.js | npm package three 0.188.0
 lib/three.core.js | 1500994 | d1b39908842386771ba74ea324af1e0e9778f9c3667a95fb2e4bef07038519a7 | three.js 0.188.0, second file | npm package three 0.188.0 (MIT)
@@ -723,6 +720,8 @@ race/src/track.js | 25346 | 7d06366db51b1af6b4d80e15aa212cb44be0b86d2d6e4fbd7259
 race/src/unicorn.js | 14546 | 336271f84f1a528b7c2b02b5678e41c71078c2dac589cd115dc69ef94c600a30 | The sleeping unicorn: she is painted right on her coat; mane, tail and horn take a whole colour with one touch. | racer/src/unicorn.js
 race/src/unieyes.js | 6559 | 1dca65238412e7fc226c0328d287b62cd5d33fa06efebee6fef7dd4b1ef554ee | The unicorn's eyes with painted lids. Copied from dollhouse3d/src/doll.js. | racer/src/unieyes.js
 race/start.js | 263 | 1e55f44ddcc5869c7faaf5f213ae136df02cd5cd789cbc63f3bd91fc3e0d3690 | starts this part | written by joined/build.mjs
+shared/audio/c_s1.m4a | 6442 | cdff1cec1b1e871b7298a46b176fabee511373609f399fa64f814722d2d47078 | voice clip "b4_8_s0" | books3d/audio/clips/b4_8_s0.m4a
+shared/audio/c_s2.m4a | 7021 | c28f98ca66135637cc017d2acfdfe3be624cc185c2eda94f468cfce98e6ba825 | voice clip "b4_7_s0" | books3d/audio/clips/b4_7_s0.m4a
 shared/audio/h_s1.m4a | 6124 | 02d62f8269af1d82733cc04fbdae86150ff591ba966c91e2efce42b138c7b9c5 | voice clip "b2_8_s0" | books3d/audio/clips/b2_8_s0.m4a
 shared/audio/l_a.m4a | 3183 | 0aa83f630b068198c0af107f32cb4c9657c1d164a4e8070a5425ac3247e5787f | voice clip "l_a" | stomp/audio/l_a.m4a
 shared/audio/l_d.m4a | 1908 | a093220d8276919922d2968a69b45785f410390f81bb86cacf83c317bf148a9d | voice clip "l_d" | stomp/audio/l_d.m4a
@@ -737,6 +736,7 @@ shared/audio/n2.m4a | 4634 | 391a373bb7355344f3b841ed7ac470439394c2f24659bb6f4ca
 shared/audio/n3.m4a | 4543 | 2d60bee67d2040b9c3384c16417bcb8c46535563fde7159c1de619d0cea2fa2e | voice clip "n_3" | books3d/audio/clips/n_3.m4a
 shared/audio/n4.m4a | 4639 | 9a4dd1ef995d78ceeb45b0cf28a303e16dad4fd8fed7c994c81ede47e9d2bc29 | voice clip "n_4" | books3d/audio/clips/n_4.m4a
 shared/audio/n5.m4a | 4580 | 0f633958f8ed559007f982631ab21b5c6e81ab495ac240f91a8be89909fdd5fb | voice clip "n5" | stomp/audio/n5.m4a
+shared/audio/w_hat.m4a | 4750 | 9d41aab93cea48c4763f1b4a134d43bf02023cedd0e60571ed059a14fac77ebb | voice clip "w_hat" | stomp/audio/w_hat.m4a
 shared/audio/w_hut.m4a | 4571 | cfc051976d84e152b160512d64eeceed19119c42dc8cbb805bb9a2d77764af49 | voice clip "w_hut" | stomp/audio/w_hut.m4a
 shared/audio/w_mat.m4a | 4611 | b9185318d9682f7974814fac89b6c313fb35c03b0117e251c92c1956a504e5dd | voice clip "w_mat" | stomp/audio/w_mat.m4a
 shared/audio/w_mud.m4a | 4746 | bbb6fa60455a6a413df8030cd6a7d4f8a99702c9ff3f7c4540164d9ccddbc33c | voice clip "w_mud" | stomp/audio/w_mud.m4a
@@ -783,7 +783,6 @@ stomp/audio/smash.m4a | 13410 | 5c6cb3c2e969da7cdeab593ca731214af116557ca3c6fb5c
 stomp/audio/w_ant.m4a | 4798 | 15ac9f1ea302e0ec75493e97ad5609c64913bcc1d47022bf0128aa81f7d0f219 | voice clip "w_ant" | stomp/audio/w_ant.m4a
 stomp/audio/w_dad.m4a | 4558 | 245a843cb10c7a83f23b43dd062b67ada1d34cd4597821d772f72c3830bc4a3c | voice clip "w_dad" | stomp/audio/w_dad.m4a
 stomp/audio/w_ham.m4a | 4225 | 8f2beb4740f1c8d096cd1cbb246333a7f68c2f80ad487099e43f4bba476994ec | voice clip "w_ham" | stomp/audio/w_ham.m4a
-stomp/audio/w_hat.m4a | 4750 | 9d41aab93cea48c4763f1b4a134d43bf02023cedd0e60571ed059a14fac77ebb | voice clip "w_hat" | stomp/audio/w_hat.m4a
 stomp/audio/w_hum.m4a | 4486 | 171df253a607684338b6d6116d9f37875830e643b06cd57b91927665b3b88538 | voice clip "w_hum" | stomp/audio/w_hum.m4a
 stomp/audio/w_mad.m4a | 4663 | 06151e123695bb82e052f80e2ecb3346fca0c03dca445adad0dcd336a80a96bd | voice clip "w_mad" | stomp/audio/w_mad.m4a
 stomp/audio/w_man.m4a | 4744 | 09497b877e5ecd40f150116316861f5399163af997828598a1a6e3c645096c67 | voice clip "w_man" | stomp/audio/w_man.m4a
@@ -798,7 +797,7 @@ stomp/src/bake.js | 3210 | f73d90d4a6ed8afb73e7c8508fc31040b83c05d6d0979fae635dc
 stomp/src/boot.js | 216 | db9bf13d65c56254c099d81c44a290f14889bfaabe48173dc952faf0ead5826c | First thing that runs: unpack the stored shapes, then start. | stomp/src/boot.js
 stomp/src/check.js | 1005 | 08760c1fbb491e19ca09765bc43f3a6bc538dc1fdde0c26fdffdb3ff3238a7fd | Checks what comes back from the tablet before the game uses it. Only a bad piece is left out. | stomp/src/check.js
 stomp/src/city.js | 23653 | 5f509a8c3659aa91db5e2c47d1921619ea92cc9cdf360049aca3bdee90fcc98b | The cardboard city: boxes (physics in physics.js), cardboard people who love it, a skyline, a road sheet and two little cars. All drawn in code. | stomp/src/city.js
-stomp/src/clips.js | 3571 | 5126e6c6f23c38d646ee92d4e133f695fbcfa60d6125aa4537a3110fe84521f3 | written by build.mjs | stomp/src/clips.js
+stomp/src/clips.js | 3581 | 5b3a71c19211b154c0c06f649c237aef1e49440cc664c3f65b4f024ffc05e61e | written by build.mjs | stomp/src/clips.js
 stomp/src/eyes.js | 4590 | e99744734aae59beba6830a99b576d4d74d6e20d687dbbfd9d167593597c245c | Big wet eyes. One shader for Rexie, the small animals and the child's drawings. | stomp/src/eyes.js
 stomp/src/film.js | 20507 | 64e4c0f4d3b0bf00383f820ebd7bdb75dde5259f95db09d66370a6d630f30ea7 | The "film look": one shared light model, soft shadows, haze, depth blur, glow and grading. | stomp/src/film.js
 stomp/src/fx.js | 3315 | ee341ec796a366c5d4e628b121298a94bad4029e260c6d748a63d6951abc998f | Dust, splashes, straw, sparkles: one pool of soft round puffs, one draw. | stomp/src/fx.js
@@ -818,11 +817,17 @@ stomp/src/toys.js | 16821 | 77e92ed3ba72465512a089546c74326805e27d774fa85bee477f
 stomp/src/ui.js | 5738 | 5805b038ee3ce0a02087faf951af1fa395f31ab710866e8a1381505fe752a78b | The few buttons there are. Every one has a picture and a word, and answers when the finger lifts. | stomp/src/ui.js
 stomp/src/world.js | 39907 | 85af6d43f50ffb36b586ae7d12fde71c90a068250e144c78141b554948142686 | The valley: land, river, grass, flowers, trees, sky, small wildlife. Everything is built in code. | stomp/src/world.js
 stomp/start.js | 385 | ed6f495b9fa1bb57ccb50046cca3aa21f6276b233047430f5581020ca3fa9086 | starts this part | written by joined/build.mjs
-sw.js | 133124 | 3880774f2fb37c5aa6f61d149f1ce4c4b8900e9ffa37d8357b918f4f79376d55 | keeps the app on the tablet for use without internet; lists every file with its hash | joined/src/sw.js
-valley/LICENSES-3d.md | 985 | 93aa2edf0477d1db2e4ab2020fa9b6e966d728697aee4ca452f02d2325b403a3 | licences of this part | world3d/publish5/LICENSES-3d.md
+sw.js | 145163 | bde957a38ff4bfcbd9e07cc75eb7cbab2e8aee3b75d41adff80201b594cd6453 | keeps the app on the tablet for use without internet; lists every file with its hash | joined/src/sw.js
+valley/LICENSES-3d.md | 1110 | 27d363ac36b1dca44d19bf4a3c07a865f7e68e636d645c5b873c2cd1736e67ab | licences of this part | world3d/publish6/LICENSES-3d.md
 valley/audio/alive.m4a | 7284 | b6c5606bcaa408cdfc0774c95e1cf9dd3afc3be5f34ae47d95c4f5e0b8f63b14 | voice clip "alive" | world3d/audio/alive.m4a
 valley/audio/ask.m4a | 17413 | 53b6e0b46a0225a6fb7a09d6ddad76dc63367d447e942eba7315cca2bd17a34d | voice clip "ask" | world3d/audio/ask.m4a
+valley/audio/b_cat.m4a | 4500 | 8bae37a5c4307a64d4e8ce055d63362301871bb5797d6bab7edef3d8d4a3d7d1 | voice clip "b_cat" | world3d/audio/b_cat.m4a
+valley/audio/b_cup.m4a | 3667 | 088424b5a47d722d9cc74328b2bd58b3467ab378b93f0d2b4c7aa670044fbea5 | voice clip "b_cup" | world3d/audio/b_cup.m4a
+valley/audio/b_cut.m4a | 4043 | 296b72721c2551bcfa03da41a3f1940563ce9323c3a6279733e637f816dbd386 | voice clip "b_cut" | world3d/audio/b_cut.m4a
 valley/audio/b_dig.m4a | 4014 | 4716d7872ecd747a85ea5effd830e1c30cd71dc02d3538b12f14f03c8e782409 | voice clip "b_dig" | world3d/audio/b_dig.m4a
+valley/audio/b_hat.m4a | 4855 | 2e4b72cf1f4c7b77c4c472b3f12dad3231cc9b9e5de5212d98f3b31be9e9ca98 | voice clip "b_hat" | world3d/audio/b_hat.m4a
+valley/audio/b_hot.m4a | 4445 | 02afea9239a1b263717dad37c732a6e3b0a668df165040ab185c56d02bd11fd9 | voice clip "b_hot" | world3d/audio/b_hot.m4a
+valley/audio/b_hug.m4a | 4737 | 2a4bfaf2e5aaff0e697ab827c2482017a17757130ce66ba567bcab7da18230a2 | voice clip "b_hug" | world3d/audio/b_hug.m4a
 valley/audio/b_hut.m4a | 4334 | 4da99dbf6ad202e72f1a530c58c8ce0fc68f1725dc57638948cb40ef7ced2ce7 | voice clip "b_hut" | world3d/audio/b_hut.m4a
 valley/audio/b_map.m4a | 6154 | f7d0e297f2ce71e7bb11f5088dde251ba1d7d45b8b9c905fb3ad0d43fda435dd | voice clip "b_map" | world3d/audio/b_map.m4a
 valley/audio/b_mat.m4a | 6473 | d990d7aeff6620aeea02086f6e42759d72c99fb3123cb951ad7222f87718921a | voice clip "b_mat" | world3d/audio/b_mat.m4a
@@ -833,11 +838,32 @@ valley/audio/b_nut.m4a | 6138 | 37173f4a5bde46a6017983b75c3817fbf62ca30c1a305d76
 valley/audio/b_pan.m4a | 6483 | c989fcdf2e7ab1f03739924c8c011aeb9c5776e370a00e86472d21527d6d24b5 | voice clip "b_pan" | world3d/audio/b_pan.m4a
 valley/audio/b_pot.m4a | 4090 | 3e2087703f3902be94ec2f17b8f7beaa12bf07c121f91904245a5c7049a917f8 | voice clip "b_pot" | world3d/audio/b_pot.m4a
 valley/audio/b_pup.m4a | 3657 | 0792b97d44a5f4f8de281563faa178e2e49b78733aa3842bfb475ac3aa725fb4 | voice clip "b_pup" | world3d/audio/b_pup.m4a
+valley/audio/b_run.m4a | 8331 | f3d082b6204b767bd4faaf93520835823e83012100dbcc4f6d74f91448064235 | voice clip "b_run" | world3d/audio/b_run.m4a
 valley/audio/b_sip.m4a | 4829 | 35ad2b4f9f6868f2a9b31db4eaa3a5348612549f0bb580d777dc683e594ba809 | voice clip "b_sip" | world3d/audio/b_sip.m4a
 valley/audio/b_tap.m4a | 4360 | 9b93149e4bb340ebf6c9634e9fc8fe41a07c080dcf5de11681936e90bf8ac179 | voice clip "b_tap" | world3d/audio/b_tap.m4a
 valley/audio/b_tin.m4a | 6084 | a0228bc45b7a2a14b9ab05d22af2d1451b5ba90c71f3e4c8d8623e6b49cc7eb6 | voice clip "b_tin" | world3d/audio/b_tin.m4a
 valley/audio/b_top.m4a | 4011 | 3785090ea85b5be9a516d917fb89a8a80b06b3b728a9834275c5de1216066c40 | voice clip "b_top" | world3d/audio/b_top.m4a
 valley/audio/blend.m4a | 7308 | e06f3dcfd26c5fcb74da1e3bf3ae74cbdb577871bac458110f68b13c8960d860 | voice clip "blend" | world3d/audio/blend.m4a
+valley/audio/c_all.m4a | 13520 | bf100fc230ca04e1a7c0d970d8940d78909b39b8e73f7caa32863b253d9cb4ba | voice clip "c_all" | world3d/audio/c_all.m4a
+valley/audio/c_book.m4a | 10257 | 19451175321d2f0796f4a06880cdfe7c1e64dfc708ed0d06db4f4dcff871af6b | voice clip "c_book" | world3d/audio/c_book.m4a
+valley/audio/c_cat.m4a | 4181 | d7397f4e97c1b14467505b6b713b6a42718a15b63569fea4a0240ef834043f6a | voice clip "c_cat" | world3d/audio/c_cat.m4a
+valley/audio/c_catch.m4a | 12720 | d0752438cdce5b44996b0e09bfc219ba3e038e9318ad6b9bca6f72d3eca0228f | voice clip "c_catch" | world3d/audio/c_catch.m4a
+valley/audio/c_end.m4a | 11144 | 932a8fe0744389d5d616c4dddaad827864f8f7cfda85d2909c51a5fb0297829a | voice clip "c_end" | world3d/audio/c_end.m4a
+valley/audio/c_hat.m4a | 4287 | 9173ec0ea925ed934498e6e9fa112a5b63ec5b001709930dcacd31ae17bff4eb | voice clip "c_hat" | world3d/audio/c_hat.m4a
+valley/audio/c_hats.m4a | 16224 | 656c63f1f244dd5f939e523a9401045bb94dc25de59eea23359106b8d52de5d7 | voice clip "c_hats" | world3d/audio/c_hats.m4a
+valley/audio/c_hot.m4a | 4167 | a1070d4f5854893bc7a5a9400ae69b698413e2bd877353b444ebcd01634b6b2e | voice clip "c_hot" | world3d/audio/c_hot.m4a
+valley/audio/c_hut.m4a | 4493 | 063716748250df12e98c569f89c16518222109f76b2bdacdb98cad08aa763eb0 | voice clip "c_hut" | world3d/audio/c_hut.m4a
+valley/audio/c_melt.m4a | 15940 | afb91fd33af30d3a54bde4244220c77f5653383364be14bf4e8ee7ff89d68804 | voice clip "c_melt" | world3d/audio/c_melt.m4a
+valley/audio/c_more.m4a | 17871 | 2b293701bd69fa8dcb9109ad22bbb98271f65f9c8415e46c61ae4330756e8dbd | voice clip "c_more" | world3d/audio/c_more.m4a
+valley/audio/c_note.m4a | 24600 | 282ede5f18d309622581f6ee1a6282e0ac254d37ad1d2dd953e9a5f35119f182 | voice clip "c_note" | world3d/audio/c_note.m4a
+valley/audio/c_purr.m4a | 14637 | 321cf20bb9a613299254fe26459e0deba053ff7d085ad0b6d5deeeeceb25b361 | voice clip "c_purr" | world3d/audio/c_purr.m4a
+valley/audio/c_ran.m4a | 4548 | 6e9418faacdd56566c7e1b9fd7178353a5b65028850cdc4a4cb75695e6697037 | voice clip "c_ran" | world3d/audio/c_ran.m4a
+valley/audio/c_s3.m4a | 7875 | ade149307ffa795b44223a5e535fabe62943d07a3616d3aa5485883b4f8fc051 | voice clip "c_s3" | world3d/audio/c_s3.m4a
+valley/audio/c_star.m4a | 17424 | 8171e45b6e654e7412f6c4351f17892679add5aa722a5f6dd1fd12b12259cc5a | voice clip "c_star" | world3d/audio/c_star.m4a
+valley/audio/c_steal.m4a | 8920 | 172dbed2568bdc71d2e4b40189c4d59ade12d67c6f640d789825092f67c436b3 | voice clip "c_steal" | world3d/audio/c_steal.m4a
+valley/audio/c_to.m4a | 4646 | eb47ca907473eac84398e48d59f363533558a46c4b0975f1f897786f05c5aaca | voice clip "c_to" | world3d/audio/c_to.m4a
+valley/audio/c_trim.m4a | 16827 | a248e99fb17b7a2c2fbf0100fd7202969bfc682dd1e41ee2878c7f55a98525aa | voice clip "c_trim" | world3d/audio/c_trim.m4a
+valley/audio/c_us.m4a | 4365 | c0d79da7fade9011d5ab6b38c7863e524e46be31f6f28da5cf671f46b2fb429e | voice clip "c_us" | world3d/audio/c_us.m4a
 valley/audio/cells.m4a | 34159 | c6b99b5aa617619b673ba6fc70af57e0d945ef0fd00a45cd1946742d7c57a74a | voice clip "cells" | world3d/audio/cells.m4a
 valley/audio/draw.m4a | 15646 | 98ddfeac0edc75a5648c41022c213779560e8d305935df0cecd7cf00558cf61d | voice clip "draw" | world3d/audio/draw.m4a
 valley/audio/find.m4a | 6156 | 7657420f59df4fd9da536615fe4f4c1a66a6b244ff4819a0cb6d9c8d5602907b | voice clip "find" | world3d/audio/find.m4a
@@ -860,13 +886,25 @@ valley/audio/h_skip.m4a | 10246 | 67e85a4ded68f8c442451e4da03df70f065bdd238cb780
 valley/audio/h_the.m4a | 3775 | fe03402f01656c6b1da690eeae5b45ed201f4aa5e8cd1ca3e35b744edf65319e | voice clip "h_the" | world3d/audio/h_the.m4a
 valley/audio/here.m4a | 8052 | a276791535b550a38f3f6439a9dadc2526b55bcb12aff2f6ab640cb968ef0a9a | voice clip "here" | world3d/audio/here.m4a
 valley/audio/intro.m4a | 17542 | f759f48e449618d6498921b91e95fef118309999e5930311c3def9521495119f | voice clip "intro" | world3d/audio/intro.m4a
+valley/audio/l_c.m4a | 2093 | 2c55b413b435c2269f6a2000a36e07afd8e1b3c7bb1bfae47fa0c79a8e83fa84 | voice clip "l_c" | world3d/audio/l_c.m4a
 valley/audio/l_g.m4a | 2633 | 366dc9c825df263a03b6468d2bfd8a1e834d66b04336c59a861a09200653416e | voice clip "l_g" | world3d/audio/l_g.m4a
 valley/audio/l_i.m4a | 2531 | 640bb29c38d17c17a04294b20e38eeae822156e3f62b362a73c892861b434929 | voice clip "l_i" | world3d/audio/l_i.m4a
 valley/audio/l_o.m4a | 2901 | e880c0ad7909385f28e75d9b0ba790d170a38fa18852a7520e9600645b3ba06e | voice clip "l_o" | world3d/audio/l_o.m4a
 valley/audio/l_p.m4a | 2198 | f83ac54aa5e3c2c34613888adbda6f387a00fc5af11c639ac7b666958f8e12c1 | voice clip "l_p" | world3d/audio/l_p.m4a
+valley/audio/l_r.m4a | 4512 | 889d831a06454fed95b8f46aa6369bc569a483331c78f0b8347ba6e1872df6d7 | voice clip "l_r" | world3d/audio/l_r.m4a
 valley/audio/l_t.m4a | 2313 | a0dd701c19cb9c2975540c2f9765fcc9075776310dcd4d49ad5a0ee152ca0cd6 | voice clip "l_t" | world3d/audio/l_t.m4a
 valley/audio/leaf.m4a | 14756 | 2a395e4c377c091a142288cbfc89429971d8ae6e45d10ed0534b4b68daac11ce | voice clip "leaf" | world3d/audio/leaf.m4a
 valley/audio/now.m4a | 6339 | 172ac7873329016bafd07aa22cc5c17fe59185e6fbf75d97336b7fcb44754ec3 | voice clip "now" | world3d/audio/now.m4a
+valley/audio/r_c_again.m4a | 14035 | 3ca6ccd21c48e1dcb2daad6e8d0a21b7e396b5c000feb4bd4e0bea501d7813ec | voice clip "r_c_again" | world3d/audio/r_c_again.m4a
+valley/audio/r_c_cup.m4a | 11023 | c7529f6231371f7147695c6c09555e5945dc7b89ffe8a7f0bbeb045389f13df4 | voice clip "r_c_cup" | world3d/audio/r_c_cup.m4a
+valley/audio/r_c_cut.m4a | 13606 | 839e7a6a35d9f2f2edffe787f461a25f10703d42c32b6f162c5bc88f4c2241f0 | voice clip "r_c_cut" | world3d/audio/r_c_cut.m4a
+valley/audio/r_c_hairy.m4a | 12128 | f93123d3db5a8c22505b75a97ea2f1634bdf1da6aaeaf7804fbf774005c0b151 | voice clip "r_c_hairy" | world3d/audio/r_c_hairy.m4a
+valley/audio/r_c_hat.m4a | 12138 | cfae499eb7768735987488c8b6a7c5be71c1cfd9144925c6065e2c40768dd050 | voice clip "r_c_hat" | world3d/audio/r_c_hat.m4a
+valley/audio/r_c_hot.m4a | 12347 | c4c1fa54f6e2999b1973e243722955dff5c76494e64adb05200eee91276df332 | voice clip "r_c_hot" | world3d/audio/r_c_hot.m4a
+valley/audio/r_c_hug.m4a | 11486 | fcd6ccc6ba9a93c10e79b451eeab685040d19c08de4d7ae231548a1c4b3c4e7e | voice clip "r_c_hug" | world3d/audio/r_c_hug.m4a
+valley/audio/r_c_run.m4a | 10178 | 203755893d230485d9eb211f5624cc93ba94343fd0fe11d5c6969d7000164888 | voice clip "r_c_run" | world3d/audio/r_c_run.m4a
+valley/audio/r_c_snow.m4a | 12780 | 6da2dd192e68a54a94ef2239e4f3cdb9a31e7bc9598b4ee83f9ce440d5f77ac3 | voice clip "r_c_snow" | world3d/audio/r_c_snow.m4a
+valley/audio/r_c_up.m4a | 12872 | 8966ff928df75f407dd128b29cf0145669f3b73386c0d9739db2f84856ea5232 | voice clip "r_c_up" | world3d/audio/r_c_up.m4a
 valley/audio/r_friend.m4a | 6130 | abe4676f35f39296569be6fdeb005336f8e69146f930bb694bab38210804c9ad | voice clip "r_friend" | world3d/audio/r_friend.m4a
 valley/audio/r_h_big.m4a | 11803 | 2f331075782e8335aa917d445070b316bc4141f16918d26c7f9972799e4fd48e | voice clip "r_h_big" | world3d/audio/r_h_big.m4a
 valley/audio/r_h_hill.m4a | 15736 | 8fc7f61e209003ea1b95960c356be481d64ac070158aee7d8f0719431508e3cd | voice clip "r_h_hill" | world3d/audio/r_h_hill.m4a
@@ -936,22 +974,31 @@ valley/audio/v_same.m4a | 16195 | a95a05923c3bb052888568c38aeef1cada4893cbf5facb
 valley/audio/v_sorry.m4a | 15386 | 4b7e4b8a8af13fe2879d54a3554955b2cbff0fc26d7a735f7fc8251fd029d89a | voice clip "v_sorry" | world3d/audio/v_sorry.m4a
 valley/audio/v_top.m4a | 4609 | ec9637325ce70bc9280dcad2a25161c513664b60448bb43341b9632c445a2fe0 | voice clip "v_top" | world3d/audio/v_top.m4a
 valley/audio/v_wipe.m4a | 12433 | f3f0aff43eea1d400f1793ffa77ae31b6d2306b0cf2478fa906966a638af352f | voice clip "v_wipe" | world3d/audio/v_wipe.m4a
+valley/audio/w_cat.m4a | 4368 | 1fb1ba6d30ed5c14360f782a85c17c1430f7522d214f833b2c002d9572d6a4ff | voice clip "w_cat" | world3d/audio/w_cat.m4a
+valley/audio/w_cup.m4a | 4491 | 27400f8a31103fe979ca9c63ddbfed8f65b1f65a11f437e602a7fe93438aa905 | voice clip "w_cup" | world3d/audio/w_cup.m4a
+valley/audio/w_cut.m4a | 4617 | 6b9c28e3e3e9c42c732eae28978fb0c48da80f11f1cde3adf6cdf9a659639c9b | voice clip "w_cut" | world3d/audio/w_cut.m4a
 valley/audio/w_dig.m4a | 4500 | 2d5217dc59b7f0fd93c7463e6dbbdcb9338baccb0fb32283c35fda5e49607e87 | voice clip "w_dig" | world3d/audio/w_dig.m4a
+valley/audio/w_hot.m4a | 5115 | c8dfdb93294eb0ab9c1550ad7f7c5d1996b5ec9122d7b21f3721bcc9014e45bd | voice clip "w_hot" | world3d/audio/w_hot.m4a
+valley/audio/w_hug.m4a | 4594 | 5f9c8a64e74310dd1cfb92271ef55bccd100235c45c28369f4240ca2340a6563 | voice clip "w_hug" | world3d/audio/w_hug.m4a
 valley/audio/w_map.m4a | 4669 | 82d329ce938529c9d639112a2ab6a931691d878be3e71e26a5dc948e9b095471 | voice clip "w_map" | world3d/audio/w_map.m4a
 valley/audio/w_mop.m4a | 4997 | 09f642395fd95b12267010a750b547de1f95474ff49f94e5d498675fe0788ec1 | voice clip "w_mop" | world3d/audio/w_mop.m4a
 valley/audio/w_nap.m4a | 4530 | 02bc20b7d7475bbd2756d87dffe645bd66a2bd72d89e1dbe42823a4b72ddaab2 | voice clip "w_nap" | world3d/audio/w_nap.m4a
 valley/audio/w_pan.m4a | 4889 | 6ae0e2f8e34f40661517e825cf70576e7911db72227299d1d2d0c0debe86dfa5 | voice clip "w_pan" | world3d/audio/w_pan.m4a
 valley/audio/w_pot.m4a | 4608 | 5f4d331e22c3ff87185bf489927ac3f1da7b9d6f155f991aa3f77b609063a9a0 | voice clip "w_pot" | world3d/audio/w_pot.m4a
+valley/audio/w_run.m4a | 4506 | 2ca66e0dd5e789b05887ae96aa9e1767299024a48622c51e7ec297455ab6bf93 | voice clip "w_run" | world3d/audio/w_run.m4a
 valley/audio/w_sip.m4a | 4764 | 88e675b8ebf48d4f00e2102f45cf52593352ab32ad6250c5fafcca50b795e814 | voice clip "w_sip" | world3d/audio/w_sip.m4a
 valley/audio/w_tap.m4a | 4552 | 48f357301fed54b795124a691e71bfb8c8e4e9e7026fb7466b96d91c8286616b | voice clip "w_tap" | world3d/audio/w_tap.m4a
 valley/audio/w_tin.m4a | 4666 | 2691b547161c9bf0d66c0aad053697700698b7a4bf9a94f79800ad484b8e4b21 | voice clip "w_tin" | world3d/audio/w_tin.m4a
 valley/audio/w_top.m4a | 4695 | 9b8adbfe2681398ca5d8a7f873ea3af9678963c1c7ca63e00dbb30d007685e1e | voice clip "w_top" | world3d/audio/w_top.m4a
 valley/audio/which.m4a | 6880 | 95fd8d1ffc8d5817be926cc00f3cc5be34d0acefcbb3f782cab55de889928fb6 | voice clip "which" | world3d/audio/which.m4a
 valley/audio/yay.m4a | 12084 | b5805ef9871819cffce54c41f5524d9b465126345350f098a24b01f917bef7b2 | voice clip "yay" | world3d/audio/yay.m4a
-valley/index.html | 12791 | ea5e27f88e174abefdd954230b00f410d0c00c04d317d880720ae5a3dae0521e | the page of this part | world3d/publish5/index.html
+valley/index.html | 12942 | 94d703c77ce0b113c62d8f29684f24098ca4c2b802f0b354eedae4f2963d52ee | the page of this part | world3d/publish6/index.html
 valley/loading.webp | 106522 | 9070677650905dcd2f41e27e0381c8789852a1d0dd4c77317c88008d2fa230cb | picture | world3d/loading.webp
+valley/packs/cat.json | 2012 | e76b4b5d23ca170ee23ca757c08a3e014b9c4e0a1e49d7d1c707b2b2fc2009cc | list of the voices and models of the adventure It is snowing cat | world3d/src/adv/
 valley/packs/hill.json | 1816 | fc1da9dacce72ebfd3b499ef6199971e3a2e8e74568ee6905f78c9f0648c30ad | list of the voices and models of the adventure The hill that snored | world3d/src/adv/
 valley/packs/river.json | 1607 | 737ad55609a0aedd96159f3d457e84375a0546956615cc0df26169844cfea8ea | list of the voices and models of the adventure The river in the pot | world3d/src/adv/
+valley/src/adv/cat.js | 34918 | c0a696490448f5a0d810811638746c8d81dfd9c46383a710efbcbe358bc719cf | The things in It Is Snowing Cat: a cloud that is a cat, two cups, his haircut, a mirror, fluffy hats, and a hut. The script is cat.story.js. | world3d/src/adv/cat.js
+valley/src/adv/cat.story.js | 4052 | 2641d7179573562f0f3e3a8639b09a477af4dc2a372d613c77df49f56dee9f0c | IT IS SNOWING CAT (SEASON-1.md, adventure 4): the script. | world3d/src/adv/cat.story.js
 valley/src/adv/hill.js | 16261 | e0f9843192b2bc658e2da914a7d08f226bff65027e14fc8b044bc50eb1843aed | The things in The Hill That Snored: the pup, the map, the mat, the pan and the tin, and what the script can ask of them. The script is hill.story.js. | world3d/src/adv/hill.js
 valley/src/adv/hill.story.js | 3973 | a41530f52626b92acded5fea9899124804e191d30863d4c98d6e123a5e192dde | THE HILL THAT SNORED (SEASON-1.md, adventure 2): the script. Plain data. How to write one: ADVENTURES.md. Check it: node test/check_adv.mjs | world3d/src/adv/hill.story.js
 valley/src/adv/river.js | 37036 | 035fa0637fb9de622acd3de48c511dffd716335662f502c8e03cd595c7561b04 | The things in The River in the Pot: fish in teacups, Dad, the dog, the pig in his bath, the mop, five pots, and a river that stands up. The script is  | world3d/src/adv/river.js
@@ -965,22 +1012,26 @@ valley/src/clips.js | 598 | b0caf4b581d5f682e317d08e1bf5236ddc6a298b353dd66463bc
 valley/src/eyes.js | 5324 | f1ea34ab6aa6103b1a0dba73b057eba8b454ca8c225980b42672b5245bc523a9 | Big wet eyes. One shader for Rexie, the small animals and the child's drawings. | world3d/src/eyes.js
 valley/src/film.js | 16976 | b5c350f14872b58711a49c77762aa86af331c0fc07658a95bac9b0a0cc897bba | The "film look": one shared light model, soft shadows, haze, depth blur, glow and grading. | world3d/src/film.js
 valley/src/gen/bunny.json | 134890 | 51c815a8cd465d5ef66beb783ddcc80082653a707fb4cab0e537230a34c490d9 | 3D model: numbers of a shape, as plain JSON | world3d/src/gen/bunny.json
+valley/src/gen/catbody.json | 41187 | 28a17807f06a6ad9dcaa799ab28bf4c789bb239f468bd52ec09cbd0197a19420 | 3D model: numbers of a shape, as plain JSON | world3d/src/gen/catbody.json
+valley/src/gen/cathead.json | 78519 | 3ee0ff6b7b414235a5265e018b558701073eff93c668712994187da74bab65b4 | 3D model: numbers of a shape, as plain JSON | world3d/src/gen/cathead.json
 valley/src/gen/ely.json | 48647 | 535a3ea81c6d4182399d8fdcb107c13a4f59cc35dc0ced38aad00d6e1c0b00b3 | 3D model: numbers of a shape, as plain JSON | world3d/src/gen/ely.json
 valley/src/gen/fish.json | 28118 | 03e933be5cbf02bbde9042d0c29b8ebbba7041576935435a5899562309094a15 | 3D model: numbers of a shape, as plain JSON | world3d/src/gen/fish.json
 valley/src/gen/lady.json | 93667 | bd585278be0137a597811673d6c9255202791877915e63b3016b00ea562dd401 | 3D model: numbers of a shape, as plain JSON | world3d/src/gen/lady.json
 valley/src/gen/pig.json | 97221 | e43c800022ba20647a516b778b33a8c190abbb36f45f0d9d2f38aecba14e8088 | 3D model: numbers of a shape, as plain JSON | world3d/src/gen/pig.json
+valley/src/gen/shelf-cat.webp | 15878 | d1c0d4ade26392ef96876aad275bc6e1f824ea9447ceedf97da6a1dbc64c41cf | picture | world3d/src/gen/shelf-cat.webp
 valley/src/gen/shelf-hill.webp | 25582 | 0b47ae585d596b072ac4d2d21f8939a5cdaf03efdc4710b18139ee5f64a2e2d8 | picture | world3d/src/gen/shelf-hill.webp
 valley/src/gen/shelf-river.webp | 24168 | 52dab1b8bc43a6a74ee7bcd6731a3869287b99db29c0aa38ea542731f4626c33 | picture | world3d/src/gen/shelf-river.webp
 valley/src/leaf.js | 20075 | 43b381071aa985817e819805383216823c4f2fcfa3c30387cc49c63d854bb17f | One real leaf on the big tree: seen from the valley, from the branch, with its ladybug, and right down to its hairs. | world3d/src/leaf.js
 valley/src/line.js | 10307 | 63ba1d661c62e9c0493e88de4e46ccb1222bc699095c53e3aafbc3a083baa917 | A sentence on a clothesline. He slides a finger along under the words; each word is said as he reaches it. Then the world does what it says. | world3d/src/line.js
-valley/src/main.js | 45910 | cbcbca3ffbda83769f5ddda5c545b03025dceb8299a23aaf598025aea3848b04 | Rexie's valley: camera journey, touch, story, quality control. | world3d/src/main.js
-valley/src/pencil.js | 40762 | 4c27e516896fb13f114958be1688430e2664c78fd2bdf3f0e16ee866e59dfbfd | The magic pencil: a drawing puffs up into a rounded creature with eyes, and goes to live in the world. | world3d/src/pencil.js
+valley/src/main.js | 46267 | adbec938bc91fa6d02e7675285bd5a046a70755888b908760bbaa10d29d0a4b8 | Rexie's valley: camera journey, touch, story, quality control. | world3d/src/main.js
+valley/src/pencil.js | 40549 | 52471d845cc59e7b0a33afc205b60d04c349d27ff1fb0b996485ca2f33c09bac | The magic pencil: a drawing puffs up into a rounded creature with eyes, and goes to live in the world. | world3d/src/pencil.js
 valley/src/pup.js | 16313 | c19cfd189a02f46ad145b6e4b743428b507353319ed510384155ae1d6b7049a7 | The hill that is really a puppy. One skinned mesh: asleep he is sunk into the meadow so only his back shows. | world3d/src/pup.js
 valley/src/rexie.js | 21176 | dc504e664046d9e40052c3ec3f5c6f01b9f0b998f706aef65a3ac6e8db20b26a | Rexie: skeleton, moods, walk, dance. Every channel is a spring, so parts follow through and settle. | world3d/src/rexie.js
+valley/src/saved.js | 4651 | eaa1a16b4f78f0bde96a53401cabedb9405e7c2b94b3c5bf1b107d4051b1e9a6 | Checks a saved world before the page uses it. Only the damaged pieces are left out; everything else loads as usual. | world3d/src/saved.js
 valley/src/sdf.js | 3589 | f1238e30bbddb9d057f501309ea2c9926646d1e70ad21df9bb900c2a556f1397 | Small sculpting kit: distance shapes, smooth joins, and "surface nets" to turn them into a mesh. | world3d/src/sdf.js
-valley/src/shelf.js | 1781 | 2720a4c7e98e917d7710374363d929753e5f07f753144cf0798bb0669af0f253 | The story shelf: one picture for each adventure he has reached, nothing to read. A ribbon hangs from the one he is in the middle of. | world3d/src/shelf.js
-valley/src/store.js | 2625 | 6b50219b7e22fc05358b73bc35935e5504f441cce99744d45ee6e2adbe08c4a7 | His world remembers. One IndexedDB record in a database of its own; a failed load never leads to an overwrite. | world3d/src/store.js
-valley/src/story.js | 32458 | 03b720be76f850147fe70b1d650c3f8d2a3cf6ace781175a54203bbdead20ad8 | Words made of sounds. For each word: hear a sound and pick its letter, slide a finger under the letters, then write them. | world3d/src/story.js
+valley/src/shelf.js | 1853 | 4198c9834f378ba03601f3f391f452e9a2dd00a4a28e235d1b88d613b5fc9f39 | The story shelf: one picture for each adventure he has reached, nothing to read. A ribbon hangs from the one he is in the middle of. | world3d/src/shelf.js
+valley/src/store.js | 3273 | 67d9dbbb9f4a0236401b68cf6821ddba92e22a4e2c9da3ff697a294a52cc7705 | His world remembers. One IndexedDB record in a database of its own; a failed load never leads to an overwrite. | world3d/src/store.js
+valley/src/story.js | 33778 | c142b07e473997dc94d37926624ad46cc9f2fce769f3e8fea8be30f4634a8c43 | Words made of sounds. For each word: hear a sound and pick its letter, slide a finger under the letters, then write them. | world3d/src/story.js
 valley/src/things.js | 30580 | b1ac06e9ed4b6127b6ab4a2b50b1ccd7acb7bab9bc6832b3e261e9fbafbf3f03 | What his words leave in the valley (nut, mud, hut), the doorway to the race, and an answer of its own for everything he taps. | world3d/src/things.js
 valley/src/wake.js | 23672 | 5954e32aad8166be7337dbd0d5ae0db0b3e5f4c60697165fa73faf3d39e3f9c6 | CIRCLE TO WAKE. A loop drawn round a thing wakes that thing and the loop melts into it. | world3d/src/wake.js
 valley/src/world.js | 40773 | 127a1525806578e133157aaafecd87e549c4e9f2e8aff141672a0f0899ca4b01 | The valley: land, river, grass, flowers, trees, sky, small wildlife. Everything is built in code. | world3d/src/world.js
