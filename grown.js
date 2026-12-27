@@ -2,6 +2,9 @@
 import { countToys, deleteAllToys, listToys, deleteToy } from './photos.js';
 import { makeFile, readFile, bringBack } from './backup.js';
 import { learned } from './learned.js';
+import { KIDS, settle, addKid, giveOpen, removeKid, inWords, some } from './know.js';
+import { animal, WORD } from './animals.js';
+import { again } from './kids.js';
 import A from './sound.js';
 const $ = id => document.getElementById(id);
 const HOLD = 3000;
@@ -26,7 +29,7 @@ async function open() {
   panel.hidden = false; panel.scrollTop = 0;
   $('sure').hidden = $('swap').hidden = true; $('said').textContent = '';
   showLevel(); showSpeed();
-  await Promise.all([showCount(), showLearned()]);
+  await Promise.all([showCount(), showLearned(), showEach()]);
   $('close').focus({ preventScroll: true });
 }
 $('close').addEventListener('click', () => { panel.hidden = true; forgetPictures(); });
@@ -38,6 +41,41 @@ async function showLearned() {
   try { list = await learned(); } catch (e) { console.warn('learned', e); list = [['', 'This cannot be read right now.']]; }
   box.replaceChildren();
   for (const [title, text] of list) { if (title) make('h3', title, box); make('p', text, box); }
+}
+
+/* ---- each child ---- */
+async function showEach(change) {
+  const box = $('each');
+  let s;
+  try { s = await (change || settle()); } catch (e) { console.warn('each child', e); box.replaceChildren(); make('p', 'This cannot be read right now.', box); return; }
+  const rows = [], button = (text, icon, inside, f, ask) => {
+    const b = make('button', undefined, inside); b.innerHTML = icon; const word = make('span', text, b);
+    b.addEventListener('click', () => {
+      if (ask && !b.dataset.asked) { b.dataset.asked = '1'; word.textContent = ask; setTimeout(() => { delete b.dataset.asked; word.textContent = text; }, 5000); return; }
+      showEach(f()).then(again);
+    });
+  };
+  if (!s.ok) rows.push(make('p', 'The tablet is full: what is new cannot be stored right now.'));
+  for (const id of s.kids.list) {
+    const row = make('div'), words = make('div'); row.innerHTML = animal(id); row.append(words); rows.push(row);
+    make('h3', WORD[id] + (id === s.kids.now ? ' (playing now)' : ''), words);
+    for (const [title, text] of inWords(s.know[id])) make('p', title + ': ' + text, words);
+    button('Take away', BIN, make('div', undefined, row), () => removeKid(id), 'Really? Its record is kept below.');
+    row.lastChild.className = 'do';
+  }
+  if (some(s.know.open)) {
+    const row = make('div'), words = make('div'); row.innerHTML = '<span></span>'; row.append(words); rows.push(row);
+    make('h3', 'Not given to a child yet', words);
+    make('p', 'Learned while no picture was chosen. The games did not note who was playing.', words);
+    for (const [title, text] of inWords(s.know.open)) make('p', title + ': ' + text, words);
+    const to = make('div', undefined, row); to.className = 'do';
+    for (const id of s.kids.list) button('Give to ' + WORD[id], animal(id), to, () => giveOpen(id), 'Really give to ' + WORD[id] + '?');
+  }
+  const more = make('div'), text = make('div'); more.innerHTML = '<span></span>'; more.append(text); rows.push(more);
+  make('p', s.kids.list.length ? 'Another child? Choose a picture:' : 'Each child can have a picture. Choose one here, or let the child touch the button in the corner of the start page:', text);
+  const add = make('div', undefined, more); add.className = 'do';
+  for (const id of KIDS) if (!s.kids.list.includes(id)) button(WORD[id], animal(id), add, () => addKid(id));
+  box.replaceChildren(...rows);
 }
 
 /* ---- sound ---- */
@@ -96,7 +134,7 @@ $('put').addEventListener('click', async () => {
   waiting = null; $('swap').hidden = true; say('Bringing everything back\u2026');
   try { await bringBack(w.bases); say('Everything from the file is back on this tablet.'); }
   catch (e) { console.warn('bringing back', e); say('It did not work. This tablet is as it was before.'); }
-  showCount(); showLearned();
+  showCount(); showLearned(); showEach(); again();
 });
 
 /* ---- toy photos ---- */

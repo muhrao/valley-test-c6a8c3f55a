@@ -159,6 +159,12 @@
     setTimeout(keepCopy, 2500);
   }, 50);
 
+  /* ---- a long pause: the tablet may be in other hands now, so the start page may ask once more who is playing (kids.js) ---- */
+  const PAUSE = 15 * 60e3;
+  JOIN.paused = () => { try { const t = +sessionStorage.getItem('dwmjoin:left'); if (t && Date.now() - t > PAUSE) sessionStorage.removeItem('dwmjoin:asked'); sessionStorage.removeItem('dwmjoin:left'); return !sessionStorage.getItem('dwmjoin:asked'); } catch { return false; } };
+  document.addEventListener('visibilitychange', () => { if (document.hidden) { try { sessionStorage.setItem('dwmjoin:left', String(Date.now())); } catch { /* not allowed: then it does not ask again */ } } else JOIN.paused(); });
+  JOIN.paused();
+
   /* ---- the offline copy ----
      A newer copy takes over when nobody sees the app: home button, screen off, or closed (why: see changeUnseen in sw.js). The other parts are fetched quietly once this one is up. */
   async function keepCopy() {
@@ -166,7 +172,7 @@
     try {
       const worker = navigator.serviceWorker;
       const reg = await worker.register(base + 'sw.js', { updateViaCache: 'none' });
-      document.addEventListener('visibilitychange', () => { if (document.hidden) reg.waiting?.postMessage({ unseen: true }); });
+      document.addEventListener('visibilitychange', () => { if (document.hidden) reg?.waiting?.postMessage({ unseen: true }); });
       await worker.ready;
       setTimeout(() => reg.active?.postMessage({ fill: part }), part ? 4000 : 9000);
       // An older separate copy of one of our own parts, in the very folder that part has here, must not serve old pages.

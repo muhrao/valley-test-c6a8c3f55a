@@ -1,7 +1,9 @@
 // The start page: two doors and four small pictures. Touch one, or anywhere near it, and it opens.
 import A from './sound.js';
+import { begin as beginKids } from './kids.js';
+import { begin as beginAlbum } from './album.js';
 
-const doors = () => [...document.querySelectorAll('[data-go]')].filter(b => b.offsetWidth);
+const doors = () => [...document.querySelectorAll('[data-go],#album')].filter(b => b.offsetWidth);
 const distance = (b, x, y) => { const r = b.getBoundingClientRect(); return Math.hypot(Math.max(r.left - x, 0, x - r.right), Math.max(r.top - y, 0, y - r.bottom)); };
 const nearest = (x, y, within) => {
   let best = null, d = within;
@@ -34,10 +36,11 @@ addEventListener('pointerup', e => {
 });
 addEventListener('pointercancel', e => { fingers.delete(e.pointerId); show(); });
 addEventListener('contextmenu', e => e.preventDefault());
-for (const b of document.querySelectorAll('[data-go]')) b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') open(b); });
+for (const b of document.querySelectorAll('[data-go],#album')) b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') open(b); });
 
 function open(door, x, y) {
   if (gone) return;
+  if (door.id === 'album') { door.dispatchEvent(new Event('open')); return; }
   gone = true;
   door.classList.add('yes');
   // The picture comes first: starting the sound can hold the page up for a quarter of a second, so it waits until the picture is on the screen.
@@ -54,9 +57,12 @@ let greeted = false;
 A.onwake = () => {
   if (greeted) return;
   greeted = true;
-  setTimeout(() => { if (!gone && !A.busy()) A.say('hello'); }, 500);
+  setTimeout(() => { if (!gone && !A.busy()) A.say(A.first || 'hello'); }, 500);
 };
 // the big pictures of the doors, read ahead, but not in the first moments: a touch right after opening must not wait for them
 setTimeout(async () => { for (const b of document.querySelectorAll('[data-go]')) { const i = new Image(); i.src = `pics/${b.dataset.go}.webp`; await i.decode().catch(() => { }); } }, 1500);
 document.body.classList.add('ready');
+// who plays, and the old drawings: whatever goes wrong there, the doors work
+JOIN.painted().then(beginKids).catch(e => console.info('who', e));
+setTimeout(() => beginAlbum().catch(e => console.info('album', e)), 900);
 window.START = { A, nearest, open }; // for the tests

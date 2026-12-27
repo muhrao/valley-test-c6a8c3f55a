@@ -13,9 +13,10 @@ button.big{height:150px;min-width:190px;font-size:25px;border-radius:40px}button
 #photo,#ink{position:absolute;left:0;top:0;width:100%;height:100%}#wait{position:absolute;left:50%;top:26px;transform:translateX(-50%);padding:12px 26px;border-radius:30px;background:#fff;font-weight:800;font-size:22px;box-shadow:0 8px 20px #1d3a5a30}
 #grid{position:absolute;inset:140px 0 0;overflow-y:auto;touch-action:pan-y;display:flex;flex-wrap:wrap;gap:22px;justify-content:center;align-content:flex-start;padding:10px 24px 40px}#grid *{touch-action:pan-y}.toy{position:relative;width:230px;height:280px;border-radius:36px;background:#fff;box-shadow:0 5px 0 #c9dcec,0 12px 24px #1d3a5a24}.toy .pick{all:unset;display:flex;width:230px;height:200px;align-items:center;justify-content:center;cursor:pointer}.toy img{max-width:190px;max-height:180px}.toy .bin{position:absolute;left:35px;bottom:10px;width:160px;height:66px;flex-direction:row;font-size:17px;border-radius:24px;background:#f1f6fb;box-shadow:none}.toy .bin svg{width:34px;height:34px}
 #sheet{position:absolute;left:50%;top:0;transform:translateX(-50%);background:#fff;border-radius:24px;box-shadow:0 10px 30px #1d3a5a22}#pal{position:absolute;right:max(14px,env(safe-area-inset-right));top:50%;transform:translateY(-50%);display:grid;grid-template-columns:1fr 1fr;gap:10px}#pal button{min-width:84px;width:84px;height:84px;padding:4px;font-size:15px;border-radius:24px;gap:3px}#pal i{width:46px;height:46px;border-radius:50%;box-shadow:inset 0 0 0 2px #0002}
+#bpeyes{position:absolute;left:max(18px,env(safe-area-inset-left));top:calc(max(18px,env(safe-area-inset-top)) + 122px);z-index:2}#eyebar{position:absolute;right:max(14px,env(safe-area-inset-right));top:50%;transform:translateY(-50%);width:178px;display:flex;flex-direction:column;align-items:stretch;gap:18px}#eyebar .say{text-align:center;font-size:27px;line-height:1.1}#eyebar .say svg{display:block;width:110px;height:110px;margin:0 auto;animation:peek 1s infinite alternate ease-in-out}@keyframes peek{from{transform:translateY(5px)}to{transform:translateY(-5px)}}
 .offer{position:absolute;top:max(18px,env(safe-area-inset-top));right:max(18px,env(safe-area-inset-right));max-width:170px;height:auto;min-height:104px;z-index:2;outline:5px solid #ff5fa2}h1{position:absolute;left:0;right:0;top:44px;margin:0;text-align:center;font-size:36px;pointer-events:none}
-@media (max-aspect-ratio:1/1){#pal{right:0;left:0;top:auto;bottom:16px;transform:none;display:flex;flex-wrap:wrap;justify-content:center}h1{font-size:26px;padding-left:120px}}
-@media (max-height:520px){button{height:78px;min-width:84px;font-size:15px}button svg{width:36px;height:36px}button.big{height:100px;min-width:140px;font-size:18px}button.big svg{width:52px;height:52px}#shot{width:96px;min-width:96px;height:96px}#pal{grid-template-columns:repeat(3,1fr)}#pal button{width:68px;min-width:68px;height:66px;font-size:13px}#pal i{width:32px;height:32px}}
+@media (max-aspect-ratio:1/1){#bpeyes{left:142px;top:max(18px,env(safe-area-inset-top))}#eyebar{left:0;right:0;top:auto;bottom:24px;transform:none;width:auto;flex-direction:row;justify-content:center;align-items:center}#pal{right:0;left:0;top:auto;bottom:16px;transform:none;display:flex;flex-wrap:wrap;justify-content:center}h1{font-size:26px;padding-left:120px}}
+@media (max-height:520px){#bpeyes{top:calc(max(18px,env(safe-area-inset-top)) + 90px)}#eyebar{gap:10px}#eyebar .say{font-size:21px}#eyebar .say svg{width:60px;height:60px}button{height:78px;min-width:84px;font-size:15px}button svg{width:36px;height:36px}button.big{height:100px;min-width:140px;font-size:18px}button.big svg{width:52px;height:52px}#shot{width:96px;min-width:96px;height:96px}#pal{grid-template-columns:repeat(3,1fr)}#pal button{width:68px;min-width:68px;height:66px;font-size:13px}#pal i{width:32px;height:32px}}
 </style><link rel="stylesheet" href="../join.css">
 <link rel="modulepreload" href="../lib/three.module.js">
 <link rel="modulepreload" href="../lib/three.core.js">
@@ -33,8 +34,12 @@ button.big{height:150px;min-width:190px;font-size:25px;border-radius:40px}button
 <link rel="modulepreload" href="src/check.js">
 <link rel="modulepreload" href="src/save.js">
 <link rel="modulepreload" href="src/toy.js">
+<link rel="modulepreload" href="src/face.js">
 <link rel="modulepreload" href="src/cut.js">
 <link rel="modulepreload" href="src/page.js">
+<link rel="modulepreload" href="src/lines.js">
+<link rel="modulepreload" href="src/drawn.js">
+<link rel="modulepreload" href="src/page2.js">
 <link rel="modulepreload" href="src/leftover.js">
 <link rel="modulepreload" href="src/worker.js">
 <link rel="modulepreload" href="src/screens.js">

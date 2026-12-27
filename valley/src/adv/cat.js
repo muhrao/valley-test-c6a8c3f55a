@@ -21,6 +21,8 @@ const puffAt = Array.from({ length: PUFFS }, (_, i) => {
   return { d: V(cos(a) * r, y, sin(a) * r), s: .30 + .09 * ((i * .618) % 1), turn: i * 1.7 };
 });
 const puffGeo = () => join([[0, 0, 0, .78], [.42, .22, .10, .52], [-.38, .26, -.12, .50], [.06, -.20, .42, .48], [-.10, .46, .20, .44]].map(([x, y, z, s]) => paint(put(ball(9, 7), x, y, z, s), [1, .985, .96], (a, b) => .72 + .28 * ss(-.7, .5, b))));
+/* the cat himself: less light through the edges than fluff has, so his outline and his ginger stay clear beside the white */
+const catMat = () => clay({ bump: .09, scale: 1.4, spec: .07, gloss: 14, rim: .55, wrap: .34, sss: [1, .56, .34] });
 const furMat = () => clay({ bump: .16, scale: 1.1, spec: .05, gloss: 10, rim: 1.25, wrap: .72, sss: [1, .93, .88] });
 
 /* a saved haircut may come from a damaged save: only a list of different puff numbers counts */
@@ -42,9 +44,9 @@ function layPuffs(mesh, c, r, out, k, t = 0, size = 1) {
 const trace = m => {
   const cut = m.x?.cut;
   if (!goodCut(cut)) return null;
-  const G = new T.Group(), fur = [1, .86, .66], tip = [1, .97, .90];
+  const G = new T.Group(), fur = [.95, .66, .36], tip = [1, .95, .86];
   const loaf = join([paint(put(ball(26, 18), 0, .30, 0, .50, .33, .40), fur), paint(put(ball(24, 16), .36, .40, .22, .29, .25, .25), fur), paint(put(ball(12, 8), .40, .33, .44, .11, .08, .07), tip), paint(put(ball(8, 6), .40, .37, .505, .032, .024, .02), [.95, .45, .45]), ...[-1, 1].map(s => paint(put(new T.ConeGeometry(.10, .20, 14, 1), .36 + .16 * s, .66, .18, 1, 1, .6, 0, -.25 * s), fur)), paint(rod([[-.44, .16, .10], [-.30, .12, .42], [.10, .11, .50], [.34, .14, .52]], .085, 26, 10), (x) => x > .16 ? tip : fur)]);
-  const mat = furMat(), body = new T.Mesh(loaf, mat), puffs = new T.InstancedMesh(puffGeo(), furMat(), PUFFS), gone = new Set(cut);
+  const mat = catMat(), body = new T.Mesh(loaf, mat), puffs = new T.InstancedMesh(puffGeo(), furMat(), PUFFS), gone = new Set(cut);
   layPuffs(puffs, [-.06, .32, -.02], [.44, .28, .34], .10, i => gone.has(i) || puffAt[i].d.y < -.35 || puffAt[i].d.x > .62 ? 0 : 1, 0, .62);
   const eyes = happyArcs([.115, .42, .455], .055);
   eyes.visible = true; eyes.position.x = .385;
@@ -69,7 +71,7 @@ function cat({ G, shadow, cam, R, A, things, SP, J, after, models, keepsake }) {
 
   /* ---- the cat: a thin little somebody inside a cloud ---- */
   const C = { g: group(), x: 0, y: 0, z: 0, yaw: 0, wantYaw: 0, size: 1.3, mode: 'none', t: 9, head: 0, headTo: 0, run: 0, step: 0, goal: null, path: null, look: 0, pant: 0, squash: 9, shiver: 9, cut: new Set(), k: new Float32Array(PUFFS).fill(1), grow: 1 };
-  const inner = group(C.g), fur = furMat();
+  const inner = group(C.g), fur = catMat();
   show(new T.Mesh(unpack(models.catbody), fur), inner);
   const head = group(inner);
   head.position.set(0, .93, .47);
@@ -82,11 +84,11 @@ function cat({ G, shadow, cam, R, A, things, SP, J, after, models, keepsake }) {
     C.tongue = show(new T.Mesh(paint(rod([[0, -.17, .37], [0, -.22, .42], [0, -.31, .41]], .045, 10, 8), [1, .46, .50]), soft), head, false);
     C.tongue.visible = false;
   }
-  const legGeo = join([paint(rod([[0, 0, 0], [0, -.20, .01], [0, -.40, .02]], .092, 10, 12), [1, .86, .66]), paint(put(ball(16, 10), 0, -.43, .05, .115, .085, .14), [1, .97, .90])]);
+  const legGeo = join([paint(rod([[0, 0, 0], [0, -.20, .01], [0, -.40, .02]], .092, 10, 12), [.95, .66, .36]), paint(put(ball(16, 10), 0, -.43, .05, .115, .085, .14), [1, .97, .90])]);
   const legs = [[.17, .30], [-.17, .30], [.18, -.36], [-.18, -.36]].map(([x, z], i) => { const g = group(inner); g.position.set(x, .50, z); show(new T.Mesh(legGeo, fur), g); g.userData.i = i; return g; });
   const tail = group(inner);
   tail.position.set(0, .72, -.50);
-  show(new T.Mesh(paint(rod([[0, 0, 0], [0, .10, -.22], [.02, .38, -.36], [0, .70, -.28], [.03, .86, -.10]], .078, 30, 10), (x, y) => y > .62 ? [1, .97, .90] : [1, .86, .66]), fur), tail);
+  show(new T.Mesh(paint(rod([[0, 0, 0], [0, .10, -.22], [.02, .38, -.36], [0, .70, -.28], [.03, .86, -.10]], .078, 30, 10), (x, y) => y > .62 ? [1, .95, .86] : floor(y * 9) % 2 ? [.80, .46, .22] : [.95, .66, .36]), fur), tail);
   const puffs = show(new T.InstancedMesh(puffGeo(), furMat(), PUFFS), inner);
   puffs.instanceMatrix.setUsage(T.DynamicDrawUsage);
   const BODY = [0, .64, -.04], ROUND = [.30, .27, .48];

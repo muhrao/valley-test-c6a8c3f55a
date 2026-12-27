@@ -1,6 +1,8 @@
-// Everything the children made and learned, as one file, and back again. Six databases, read and written whole.
+// Everything the children made and learned, as one file, and back again. Eight databases, read and written whole.
 // The parts check every record themselves when they load it, so a damaged file cannot stop them.
-const BASES = { 'rexie-valley-2': 'world', 'rexie-racer-1': 'world', 'rexie-books-1': 'world', 'azp-dollhouse': 'kv', 'azp-toycam': 'kv', 'azp-stomp': 'kv' };
+const BASES = { 'rexie-valley-2': 'world', 'rexie-racer-1': 'world', 'rexie-books-1': 'world', 'azp-dollhouse': 'kv', 'azp-toycam': 'kv', 'azp-stomp': 'kv', 'azp-playground': 'kv', 'azp-album': 'kv' };
+// Files made before these two existed say nothing about them: then they stay as they are.
+const LATER = ['azp-playground', 'azp-album'];
 const KIND = 'playground-save', MOST = 4e8;
 
 const done = q => new Promise((ok, no) => { q.onsuccess = () => ok(q.result); q.onerror = () => no(q.error); });
@@ -83,6 +85,7 @@ export async function readFile(file) {
   if (!d || d.kind !== KIND || d.v !== 1 || !d.bases || typeof d.bases !== 'object') throw new Error('another kind of file');
   const out = {};
   for (const name in BASES) {
+    if (LATER.includes(name) && !Object.hasOwn(d.bases, name)) continue;
     const rows = Object.hasOwn(d.bases, name) ? d.bases[name] : [];
     if (!Array.isArray(rows) || !rows.every(r => Array.isArray(r) && r.length === 2 && typeof r[0] === 'string' && r[0].length > 0 && r[0].length <= 100)) throw new Error('damaged: ' + name);
     out[name] = rows.map(([k, v]) => [k, unpack(v)]);
@@ -97,7 +100,7 @@ export async function bringBack(bases) {
   for (const name in BASES) before[name] = await readBase(name);
   const touched = [];
   try {
-    for (const name in BASES) { touched.push(name); await writeBase(name, bases[name]); }
+    for (const name in BASES) { if (!bases[name]) continue; touched.push(name); await writeBase(name, bases[name]); }
   } catch (e) {
     for (const name of touched) await writeBase(name, before[name]).catch(() => { });
     throw e;
