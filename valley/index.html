@@ -18,13 +18,19 @@ button svg{width:44px;height:44px;filter:drop-shadow(0 2px 2px #6b400033)}
 /* while a line is being drawn the colours shrink to the one in use and let touches through */
 #tray{transition:transform .25s,opacity .25s;transform-origin:50% 100%}.inking #bar>button:not(#undo){opacity:.0;pointer-events:none}.stroke #tray{transform:scale(.6);opacity:.55}.stroke #bar *{pointer-events:none!important}#bar>button{transition:opacity .25s,transform .16s cubic-bezier(.3,1.9,.5,1),box-shadow .12s}
 #book{position:fixed;inset:0;z-index:8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:#fff6;transition:opacity .3s;opacity:0}#book.open{opacity:1}#book .cover{width:min(62vw,64vh);aspect-ratio:1.05;border-radius:14px 26px 26px 14px;background:linear-gradient(90deg,#e9a63c 0 5%,#ffc75a 7%,#ffd980 100%);box-shadow:0 5px 0 #fff8e6,0 9px 0 #d99a50,0 22px 40px #3a2a1050;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transform:rotate(-2deg) scale(.7);transition:transform .45s cubic-bezier(.3,1.7,.5,1)}#book.open .cover{transform:rotate(-2deg)}#book svg{width:62%}#book b{font-size:min(7vw,7vh);color:#4a3420}#book i{font-style:normal;font-weight:700;font-size:20px;color:#8a5a24}#book button svg{width:44px}
-#shelf{position:fixed;inset:0;z-index:7;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff5;opacity:0;transition:opacity .25s}#shelf.up{opacity:1}#shelf .row{display:flex;flex-wrap:wrap;gap:clamp(10px,2vw,26px);align-items:flex-end;justify-content:center;max-width:94vw;transform:translateY(40px) scale(.9);transition:transform .4s cubic-bezier(.3,1.6,.5,1)}#shelf.up .row{transform:none}#shelf .pic{position:relative;width:min(calc(88vw/var(--n) - 26px),40vh,330px);min-width:128px;height:auto;aspect-ratio:1;padding:10px;border-radius:30px}#shelf .pic img{width:100%;height:100%;object-fit:cover;border-radius:22px;display:block;pointer-events:none}#shelf .pic.half{animation:b .7s infinite alternate cubic-bezier(.3,0,.6,1)}#shelf .rib{position:absolute;right:24px;top:-6px;width:26px;height:64px}#shelf .board{width:min(94vw,1240px);height:26px;margin-top:8px;border-radius:14px;background:linear-gradient(#f0b56c,#c98238);box-shadow:0 3px 0 #ffdda6 inset,0 12px 22px #3a2a1040}#shelf .shut{margin-top:26px;min-width:84px;height:76px}@media (max-height:480px){#shelf .shut{position:absolute;right:16px;top:12px;margin:0}}
+#shelf{position:fixed;inset:0;z-index:7;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff5;opacity:0;transition:opacity .25s}#shelf.up{opacity:1}#shelf .row{display:flex;flex-wrap:wrap;gap:clamp(10px,2vw,26px);align-items:flex-end;justify-content:center;max-width:94vw;transform:translateY(40px) scale(.9);transition:transform .4s cubic-bezier(.3,1.6,.5,1)}#shelf.up .row{transform:none}#shelf .pic{position:relative;width:min(calc(88vw/var(--n) - 26px),40vh,330px);min-width:128px;height:auto;aspect-ratio:1;padding:10px;border-radius:30px}#shelf .pic img{width:100%;height:100%;object-fit:cover;border-radius:22px;display:block;pointer-events:none}#shelf .pic.half{animation:b .7s infinite alternate cubic-bezier(.3,0,.6,1)}#shelf .rib{position:absolute;right:24px;top:-6px;width:26px;height:64px}#shelf .board{width:min(94vw,1240px);height:26px;margin-top:8px;border-radius:14px;background:linear-gradient(#f0b56c,#c98238);box-shadow:0 3px 0 #ffdda6 inset,0 12px 22px #3a2a1040}#shelf.two .pic{width:min(calc(88vw/var(--n) - 26px),33vh,330px)}#shelf.two .board{width:min(94vw,calc(var(--n)*(min(88vw/var(--n) - 26px,33vh) + 44px)));flex:none}#shelf .board + .row{margin-top:14px}#shelf .shut{margin-top:26px;min-width:84px;height:76px}@media (max-height:480px){#shelf.two .board{height:16px;margin-top:4px}#shelf .shut{position:absolute;right:16px;top:12px;margin:0}}
 #note{position:fixed;left:50%;top:18px;transform:translateX(-50%);z-index:4;max-width:80vw;padding:12px 24px;border-radius:26px;background:#fffdf6;color:#4a3420;font-weight:700;font-size:18px;box-shadow:0 6px 18px #3a2a1030;pointer-events:none}
 .ink{pointer-events:auto;min-width:74px;height:78px;padding:4px 6px;font-size:14px;border-radius:26px}.ink i{width:38px;height:38px;border-radius:50%;background:var(--c);background:radial-gradient(circle at 34% 28%,#fff 0 8%,color-mix(in srgb,var(--c) 60%,#fff) 22%,var(--c) 58%,color-mix(in srgb,var(--c) 75%,#000) 100%);box-shadow:0 3px 4px #0003}.ink.on{background:#fff}
 @media (max-width:520px),(max-height:480px){button{min-width:78px;height:70px;font-size:14px;padding:4px 8px;border-radius:24px}button svg{width:34px;height:34px}#bar{gap:9px}#words{gap:8px}#tray{gap:5px}.ink{min-width:64px;height:68px;font-size:12px}.ink i{width:30px;height:30px}}
 /* a phone on its side: buttons in the corner over the water, so Rexie and the nut are free */
 @media (max-height:480px) and (min-aspect-ratio:4/3){#bar{justify-content:flex-end;padding-right:max(12px,env(safe-area-inset-right))}#words,#tray{justify-content:flex-end}}
-</style><link rel="stylesheet" href="../join.css">
+</style><style>
+/* added when joining: a word on the button Close */
+#shelf .shut{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;height:84px}
+#shelf .shut svg{width:44px;height:44px}
+#shelf .shut span{font:800 16px/1 ui-rounded,"Nunito","Segoe UI",system-ui,sans-serif;color:#4a3420}
+</style>
+<link rel="stylesheet" href="../join.css">
 <link rel="modulepreload" href="../lib/three.module.js">
 <link rel="modulepreload" href="../lib/three.core.js">
 <link rel="modulepreload" href="src/film.js">
@@ -53,6 +59,11 @@ button svg{width:44px;height:44px;filter:drop-shadow(0 2px 2px #6b400033)}
 <link rel="modulepreload" href="src/adv/cat.js">
 <link rel="modulepreload" href="src/adv/nub.story.js">
 <link rel="modulepreload" href="src/adv/nub.js">
+<link rel="modulepreload" href="src/adv/jam.story.js">
+<link rel="modulepreload" href="src/adv/jam.js">
+<link rel="modulepreload" href="src/adv/yak.story.js">
+<link rel="modulepreload" href="src/adv/kit.js">
+<link rel="modulepreload" href="src/adv/yak.js">
 <link rel="modulepreload" href="src/shelf.js">
 <link rel="modulepreload" href="src/audio.js">
 <link rel="modulepreload" href="src/store.js">

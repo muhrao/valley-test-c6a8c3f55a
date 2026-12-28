@@ -2,7 +2,9 @@
 import { dist, pieces } from './cut.js'; import { calmAreas, soften } from './lines.js';
 const { min, max, abs, round, floor, sqrt } = Math, F32 = Float32Array;
 /* darkest or brightest within r, row by row and then column by column */
-const reach = (a, W, H, r, f) => { const t = new F32(a.length), o = new F32(a.length); for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { let v = a[y * W + x]; for (let u = max(0, x - r); u <= min(W - 1, x + r); u++) v = f(v, a[y * W + u]); t[y * W + x] = v; } for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { let v = t[y * W + x]; for (let u = max(0, y - r); u <= min(H - 1, y + r); u++) v = f(v, t[u * W + x]); o[y * W + x] = v; } return o; };
+const reach = (a, W, H, r, f) => { const t = new F32(a.length), o = new F32(a.length), hi = f === max; for (let y = 0; y < H; y++) strip(a, t, y * W, 1, W, r, hi); for (let x = 0; x < W; x++) strip(t, o, x, W, H, r, hi); return o; };
+/* one row or column: blocks as long as the window, best so far from the left and from the right */
+function strip(a, o, s, d, n, r, hi) { const w = 2 * r + 1, N = Math.ceil((n + 2 * r) / w) * w, no = hi ? -1e9 : 1e9, v = new F32(N).fill(no), g = new F32(N), h = new F32(N); for (let i = 0; i < n; i++) v[i + r] = a[s + i * d]; if (hi) { for (let i = 0; i < N; i++) g[i] = i % w && g[i - 1] > v[i] ? g[i - 1] : v[i]; for (let i = N - 1; i >= 0; i--) h[i] = (i + 1) % w && h[i + 1] > v[i] ? h[i + 1] : v[i]; } else { for (let i = 0; i < N; i++) g[i] = i % w && g[i - 1] < v[i] ? g[i - 1] : v[i]; for (let i = N - 1; i >= 0; i--) h[i] = (i + 1) % w && h[i + 1] < v[i] ? h[i + 1] : v[i]; } for (let i = 0; i < n; i++) { const p = h[i], q = g[i + 2 * r]; o[s + i * d] = hi ? p > q ? p : q : p < q ? p : q; } }
 
 /* the cut-out on a grid half as fine as the page: light, mask, and how much darker each spot is than its surroundings */
 export function linesOf({ data, w, h, PW = 1400, PH = 1000 }) {

@@ -1,6 +1,10 @@
 // Calm areas and calm lines for the coloring page: no slivers, no combs, no doubled edges, no lone dots.
-import { dist, pieces, shrink } from './cut.js';
+import { pieces, shrink } from './cut.js';
 const { min, max, sqrt, exp, hypot, round, floor } = Math, F32 = Float32Array;
+/* the same distances as in cut.js, written for the big page: about three times as fast */
+export function dist(m, W, H, v = 1) { const n = W * H, d = new Float32Array(n), D = 1.414; for (let i = 0; i < n; i++) d[i] = m[i] === v ? 0 : 1e6; down(d, W, H, D); up(d, W, H, D); return d; }
+function down(d, W, H, D) { for (let y = 0, i = 0; y < H; y++) for (let x = 0; x < W; x++, i++) { let q = d[i], a; if (q === 0) continue; if (x && (a = d[i - 1] + 1) < q) q = a; if (y) { if ((a = d[i - W] + 1) < q) q = a; if (x && (a = d[i - W - 1] + D) < q) q = a; if (x < W - 1 && (a = d[i - W + 1] + D) < q) q = a; } d[i] = q; } }
+function up(d, W, H, D) { for (let y = H - 1, i = W * H - 1; y >= 0; y--) for (let x = W - 1; x >= 0; x--, i--) { let q = d[i], a; if (q === 0) continue; if (x < W - 1 && (a = d[i + 1] + 1) < q) q = a; if (y < H - 1) { if ((a = d[i + W] + 1) < q) q = a; if (x < W - 1 && (a = d[i + W + 1] + D) < q) q = a; if (x && (a = d[i + W - 1] + D) < q) q = a; } d[i] = q; } }
 
 /* Areas too small or too thin to color join the neighbour they touch most. lab is changed in place and numbered again; returns the sizes */
 export function calmAreas(lab, W, H, least, deep) {
@@ -39,8 +43,8 @@ export function fineLines({ pre, al, w, h, PW, PH, at, lab, E, most = 12 }) {
     const near = dist(mid, gw, gh), on = new Uint8Array(G); for (let i = 0; i < G; i++) on[i] = near[i] < 1.6 && D[i] ? 1 : 0;
     const q = pieces(on, gw, gh), I = Array.from({ length: q.n + 1 }, () => ({ x0: 1e9, x1: 0, y0: 1e9, y1: 0, top: 0, n: 0, s: 0, ss: 0 }));
     for (let i = 0; i < G; i++) { const l = q.L[i]; if (!l) continue; const o = I[l], x = i % gw, y = i / gw | 0, d = far[page(x, y)]; o.x0 = min(o.x0, x); o.x1 = max(o.x1, x); o.y0 = min(o.y0, y); o.y1 = max(o.y1, y); o.top = max(o.top, D[i]); o.n++; o.s += d; o.ss += d * d; }
-    const long = o => hypot(o.x1 - o.x0, o.y1 - o.y0), L = []; for (let l = 1; l <= q.n; l++) { const o = I[l], m = o.s / o.n, dev = sqrt(max(0, o.ss / o.n - m * m)); if (o.top < th * 1.25 || long(o) < 52) continue; if (dev < 5 && m < 44) continue; /* runs along a border: the same edge twice */ if (o.n > long(o) * 5.5) continue; /* a tangle */ L.push([l, o.top * sqrt(long(o)), o]); }
-    /* a row of alike short lines is a comb (keys, ribs, fur): out */ const comb = L.filter(([, , o]) => L.filter(([, , p]) => p !== o && hypot((o.x0 + o.x1 - p.x0 - p.x1) / 2, (o.y0 + o.y1 - p.y0 - p.y1) / 2) < max(long(o), long(p)) * .7 && long(p) < long(o) * 2).length >= 2); const good = L.filter(e => !comb.includes(e)).sort((p, q) => q[1] - p[1]);
+    const long = o => hypot(o.x1 - o.x0, o.y1 - o.y0), L = []; for (let l = 1; l <= q.n; l++) { const o = I[l], m = o.s / o.n, dev = sqrt(max(0, o.ss / o.n - m * m)); if (o.top < th * 1.25 || long(o) < 52) continue; if (m < 50 && dev < 17) continue; /* runs along a border: the same edge twice */ if (o.n > long(o) * 5.5) continue; /* a tangle */ L.push([l, o.top * sqrt(long(o)), o]); }
+    /* a row of alike short lines is a comb (keys, ribs, fur): out */ const comb = L.filter(([, , o]) => L.filter(([, , p]) => p !== o && hypot((o.x0 + o.x1 - p.x0 - p.x1) / 2, (o.y0 + o.y1 - p.y0 - p.y1) / 2) < min(52, max(long(o), long(p)) * .7) && long(p) < long(o) * 2).length >= 2); const good = L.filter(e => !comb.includes(e)).sort((p, q) => q[1] - p[1]);
     if (good.length > most && f < 3) continue; const keep = new Uint8Array(q.n + 1); for (const [l] of good.slice(0, most)) keep[l] = 1; if (good.length > most * 2.5) break;
     const m = new Uint8Array(G); for (let i = 0; i < G; i++) if (mid[i] && keep[q.L[i]]) m[i] = 1; const s = soften(Float32Array.from(dist(m, gw, gh), d => max(0, 1 - d / 5)), gw, gh, 1);
     const big = grow(s, gw, gh, round(at.w), round(at.h)), bw = round(at.w), bh = round(at.h), X0 = round(at.x), Y0 = round(at.y); for (let y = 0; y < bh; y++) for (let x = 0; x < bw; x++) { const X = X0 + x, Q = Y0 + y; if (X < 0 || Q < 0 || X >= PW || Q >= PH || !lab[Q * PW + X]) continue; out[Q * PW + X] = 255 * max(0, min(1, (big[y * bw + x] - .36) * 6)); }
